@@ -308,9 +308,12 @@
     if (!channel) return;
     const [w, h] = FIGURE.size;
     drawing.style.maxHeight = `${Math.round(h * 1.3)}px`;
+    delete root.dataset.tight;
     const parts = [...drawing.parentElement.children].filter((e) => e !== drawing);
     const tall = Math.ceil(Math.min((drawing.clientWidth * h) / w, h * 1.3) + parts.reduce((sum, e) => sum + e.offsetHeight, 0) + 8);
     if (Math.abs(tall - innerHeight) > 4) channel.resize({ heightPx: tall });
+    // A page gives a figure its least height, except in a guide on a small screen: there the drawing and its steps come first.
+    if (innerHeight < FIGURE.minHeightPx) root.dataset.tight = '';
   }
 
   function report(announce) {

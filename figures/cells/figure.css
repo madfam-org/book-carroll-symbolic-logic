@@ -110,5 +110,8 @@ button:focus-visible { outline-offset: -2px; }
 .note { flex: 1 1 100%; margin: 0.6rem 0 0; color: #5d6470; }
 :root[data-theme="dark"] .note { color: #a9b0bc; }
 
+/* In a guide on a small screen the frame cannot grow, and the guide says what the notes say: only the steps stay under the drawing. */
+:root[data-tight] #controls > :not(.steps) { display: none; }
+
 /* A point the reader can take. A still plate shows it as any other point. */
 svg .grab { opacity: 1; cursor: grab; touch-action: none; }
