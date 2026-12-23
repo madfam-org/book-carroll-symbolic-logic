@@ -1,0 +1,406 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "circles",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "renderTier": "svg",
+  "usesWasm": false,
+  "aspectRatio": "200/200",
+  "minHeightPx": 220,
+  "maxPayloadKb": 80,
+  "parameters": {
+    "shown": {
+      "type": "enum",
+      "values": [
+        "f01",
+        "f02",
+        "f03",
+        "f04",
+        "f05",
+        "f06",
+        "f07",
+        "f08",
+        "f09",
+        "f10",
+        "f18",
+        "f19",
+        "f20",
+        "f21",
+        "f22",
+        "f23",
+        "f24",
+        "f25",
+        "f26",
+        "f27",
+        "f28",
+        "f29",
+        "f30",
+        "f31",
+        "f32",
+        "f33",
+        "f34",
+        "f35",
+        "f36"
+      ],
+      "default": "f01"
+    }
+  },
+  "plates": [
+    {
+      "id": "f01",
+      "label": {
+        "en": "Diagram: x inside y.",
+        "es-MX": "Diagrama: x dentro de y."
+      },
+      "params": {
+        "shown": "f01"
+      },
+      "file": "plates/f01.svg",
+      "format": "svg"
+    },
+    {
+      "id": "f02",
+      "label": {
+        "en": "Diagram: y inside x.",
+        "es-MX": "Diagrama: y dentro de x."
+      },
+      "params": {
+        "shown": "f02"
+      },
+      "file": "plates/f02.svg",
+      "format": "svg"
+    },
+    {
+      "id": "f03",
+      "label": {
+        "en": "Diagram: x and y apart.",
+        "es-MX": "Diagrama: x e y separados."
+      },
+      "params": {
+        "shown": "f03"
+      },
+      "file": "plates/f03.svg",
+      "format": "svg"
+    },
+    {
+      "id": "f04",
+      "label": {
+        "en": "Diagram: x and y cross.",
+        "es-MX": "Diagrama: x e y se cortan."
+      },
+      "params": {
+        "shown": "f04"
+      },
+      "file": "plates/f04.svg",
+      "format": "svg"
+    },
+    {
+      "id": "f05",
+      "label": {
+        "en": "Diagram: two circles that cross, with a cross in the part they share.",
+        "es-MX": "Diagrama: dos círculos que se cortan, con una cruz en la parte común."
+      },
+      "params": {
+        "shown": "f05"
+      },
+      "file": "plates/f05.svg",
+      "format": "svg"
+    },
+    {
+      "id": "f06",
+      "label": {
+        "en": "Diagram: two circles that cross, with the part they share shaded.",
+        "es-MX": "Diagrama: dos círculos que se cortan, con la parte común sombreada."
+      },
+      "params": {
+        "shown": "f06"
+      },
+      "file": "plates/f06.svg",
+      "format": "svg"
+    },
+    {
+      "id": "f07",
+      "label": {
+        "en": "Diagram: two circles that cross; the rest of the first is shaded, and the part they share has a cross.",
+        "es-MX": "Diagrama: dos círculos que se cortan; lo demás del primero está sombreado y la parte común lleva una cruz."
+      },
+      "params": {
+        "shown": "f07"
+      },
+      "file": "plates/f07.svg",
+      "format": "svg"
+    },
+    {
+      "id": "f08",
+      "label": {
+        "en": "Diagram: three circles, x, m and y, each of them crossing the other two.",
+        "es-MX": "Diagrama: tres círculos, x, m e y, cada uno corta a los otros dos."
+      },
+      "params": {
+        "shown": "f08"
+      },
+      "file": "plates/f08.svg",
+      "format": "svg"
+    },
+    {
+      "id": "f09",
+      "label": {
+        "en": "Diagram: four ellipses, a, b, c and d, in fifteen closed parts.",
+        "es-MX": "Diagrama: cuatro elipses, a, b, c y d, en quince partes cerradas."
+      },
+      "params": {
+        "shown": "f09"
+      },
+      "file": "plates/f09.svg",
+      "format": "svg"
+    },
+    {
+      "id": "f10",
+      "label": {
+        "en": "Diagram: four ellipses, a, b, d and e, and a round c with a small ellipse in the middle, which is outside c.",
+        "es-MX": "Diagrama: cuatro elipses, a, b, d y e, y una c redonda con una elipse pequeña en medio, que queda fuera de c."
+      },
+      "params": {
+        "shown": "f10"
+      },
+      "file": "plates/f10.svg",
+      "format": "svg"
+    },
+    {
+      "id": "f18",
+      "label": {
+        "en": "Diagram: x and m apart.",
+        "es-MX": "Diagrama: x y m separados."
+      },
+      "params": {
+        "shown": "f18"
+      },
+      "file": "plates/f18.svg",
+      "format": "svg"
+    },
+    {
+      "id": "f19",
+      "label": {
+        "en": "Diagram: y and m apart.",
+        "es-MX": "Diagrama: y y m separados."
+      },
+      "params": {
+        "shown": "f19"
+      },
+      "file": "plates/f19.svg",
+      "format": "svg"
+    },
+    {
+      "id": "f20",
+      "label": {
+        "en": "Diagram: y and m cross.",
+        "es-MX": "Diagrama: y y m se cortan."
+      },
+      "params": {
+        "shown": "f20"
+      },
+      "file": "plates/f20.svg",
+      "format": "svg"
+    },
+    {
+      "id": "f21",
+      "label": {
+        "en": "Diagram: y inside m.",
+        "es-MX": "Diagrama: y dentro de m."
+      },
+      "params": {
+        "shown": "f21"
+      },
+      "file": "plates/f21.svg",
+      "format": "svg"
+    },
+    {
+      "id": "f22",
+      "label": {
+        "en": "Diagram: x, y and m apart.",
+        "es-MX": "Diagrama: x, y y m separados."
+      },
+      "params": {
+        "shown": "f22"
+      },
+      "file": "plates/f22.svg",
+      "format": "svg"
+    },
+    {
+      "id": "f23",
+      "label": {
+        "en": "Diagram: x and y cross, m apart.",
+        "es-MX": "Diagrama: x e y se cortan, m aparte."
+      },
+      "params": {
+        "shown": "f23"
+      },
+      "file": "plates/f23.svg",
+      "format": "svg"
+    },
+    {
+      "id": "f24",
+      "label": {
+        "en": "Diagram: x and y the same circle, m apart.",
+        "es-MX": "Diagrama: x e y son el mismo círculo, m aparte."
+      },
+      "params": {
+        "shown": "f24"
+      },
+      "file": "plates/f24.svg",
+      "format": "svg"
+    },
+    {
+      "id": "f25",
+      "label": {
+        "en": "Diagram: x inside y, m apart.",
+        "es-MX": "Diagrama: x dentro de y, m aparte."
+      },
+      "params": {
+        "shown": "f25"
+      },
+      "file": "plates/f25.svg",
+      "format": "svg"
+    },
+    {
+      "id": "f26",
+      "label": {
+        "en": "Diagram: y inside x, m apart.",
+        "es-MX": "Diagrama: y dentro de x, m aparte."
+      },
+      "params": {
+        "shown": "f26"
+      },
+      "file": "plates/f26.svg",
+      "format": "svg"
+    },
+    {
+      "id": "f27",
+      "label": {
+        "en": "Diagram: x apart; y and m cross.",
+        "es-MX": "Diagrama: x aparte; y y m se cortan."
+      },
+      "params": {
+        "shown": "f27"
+      },
+      "file": "plates/f27.svg",
+      "format": "svg"
+    },
+    {
+      "id": "f28",
+      "label": {
+        "en": "Diagram: x crosses y, y crosses m, x and m apart.",
+        "es-MX": "Diagrama: x corta a y, y corta a m, x y m separados."
+      },
+      "params": {
+        "shown": "f28"
+      },
+      "file": "plates/f28.svg",
+      "format": "svg"
+    },
+    {
+      "id": "f29",
+      "label": {
+        "en": "Diagram: x inside y; y crosses m, x does not.",
+        "es-MX": "Diagrama: x dentro de y; y corta a m, x no."
+      },
+      "params": {
+        "shown": "f29"
+      },
+      "file": "plates/f29.svg",
+      "format": "svg"
+    },
+    {
+      "id": "f30",
+      "label": {
+        "en": "Diagram: x apart; y inside m.",
+        "es-MX": "Diagrama: x aparte; y dentro de m."
+      },
+      "params": {
+        "shown": "f30"
+      },
+      "file": "plates/f30.svg",
+      "format": "svg"
+    },
+    {
+      "id": "f31",
+      "label": {
+        "en": "Diagram: x and y apart.",
+        "es-MX": "Diagrama: x e y separados."
+      },
+      "params": {
+        "shown": "f31"
+      },
+      "file": "plates/f31.svg",
+      "format": "svg"
+    },
+    {
+      "id": "f32",
+      "label": {
+        "en": "Diagram: x and y cross.",
+        "es-MX": "Diagrama: x e y se cortan."
+      },
+      "params": {
+        "shown": "f32"
+      },
+      "file": "plates/f32.svg",
+      "format": "svg"
+    },
+    {
+      "id": "f33",
+      "label": {
+        "en": "Diagram: x and y the same circle.",
+        "es-MX": "Diagrama: x e y son el mismo círculo."
+      },
+      "params": {
+        "shown": "f33"
+      },
+      "file": "plates/f33.svg",
+      "format": "svg"
+    },
+    {
+      "id": "f34",
+      "label": {
+        "en": "Diagram: x inside y.",
+        "es-MX": "Diagrama: x dentro de y."
+      },
+      "params": {
+        "shown": "f34"
+      },
+      "file": "plates/f34.svg",
+      "format": "svg"
+    },
+    {
+      "id": "f35",
+      "label": {
+        "en": "Diagram: y inside x.",
+        "es-MX": "Diagrama: y dentro de x."
+      },
+      "params": {
+        "shown": "f35"
+      },
+      "file": "plates/f35.svg",
+      "format": "svg"
+    },
+    {
+      "id": "f36",
+      "label": {
+        "en": "Diagram: three circles, x, m and y; what x and m share is shaded; one cross stands in m alone, one in the shaded part outside y.",
+        "es-MX": "Diagrama: tres círculos, x, m e y; lo que x y m comparten está sombreado; hay una cruz en m sola y otra en la parte sombreada fuera de y."
+      },
+      "params": {
+        "shown": "f36"
+      },
+      "file": "plates/f36.svg",
+      "format": "svg"
+    }
+  ],
+  "accessibility": {
+    "summary": {
+      "en": "Circles and ellipses, each for a class of things. Two that cross share the things that belong to both.",
+      "es-MX": "Círculos y elipses, cada uno para una clase de cosas. Dos que se cortan comparten las cosas que son de ambas."
+    },
+    "dataTable": true,
+    "reducedMotion": "instant"
+  }
+}

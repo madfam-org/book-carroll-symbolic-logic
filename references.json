@@ -1,0 +1,52 @@
+[
+  {
+    "id": "carroll-1897",
+    "type": "book",
+    "title": "Symbolic Logic. Part I: Elementary",
+    "author": [
+      {
+        "family": "Carroll",
+        "given": "Lewis"
+      }
+    ],
+    "edition": "4",
+    "publisher": "Macmillan and Co.",
+    "publisher-place": "London",
+    "issued": {
+      "date-parts": [
+        [
+          1897
+        ]
+      ]
+    }
+  },
+  {
+    "id": "carroll-1896",
+    "type": "book",
+    "title": "Symbolic Logic. Part I: Elementary",
+    "author": [
+      {
+        "family": "Carroll",
+        "given": "Lewis"
+      }
+    ],
+    "edition": "2",
+    "publisher": "Macmillan and Co.",
+    "publisher-place": "London",
+    "issued": {
+      "date-parts": [
+        [
+          1896
+        ]
+      ]
+    },
+    "URL": "https://archive.org/details/symboliclogic00carr"
+  },
+  {
+    "id": "gutenberg-28696",
+    "type": "webpage",
+    "title": "Symbolic Logic (transcription no. 28696)",
+    "publisher": "Project Gutenberg",
+    "URL": "https://www.gutenberg.org/ebooks/28696"
+  }
+]

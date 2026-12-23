@@ -1,0 +1,154 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "two-premisses",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "renderTier": "svg",
+  "usesWasm": false,
+  "aspectRatio": "360/300",
+  "minHeightPx": 640,
+  "maxPayloadKb": 64,
+  "parameters": {
+    "tale": {
+      "type": "enum",
+      "values": [
+        "serpent",
+        "lions",
+        "pigs",
+        "misers",
+        "rabbits",
+        "walking",
+        "sugar",
+        "business",
+        "letters"
+      ],
+      "default": "serpent"
+    },
+    "first": {
+      "type": "enum",
+      "values": [
+        "all-x-m",
+        "all-x-m'",
+        "all-x'-m",
+        "all-x'-m'",
+        "all-m-x",
+        "all-m-x'",
+        "all-m'-x",
+        "all-m'-x'",
+        "no-x-m",
+        "no-x-m'",
+        "no-x'-m",
+        "no-x'-m'",
+        "some-x-m",
+        "some-x-m'",
+        "some-x'-m",
+        "some-x'-m'"
+      ],
+      "default": "all-x-m"
+    },
+    "second": {
+      "type": "enum",
+      "values": [
+        "all-y-m",
+        "all-y-m'",
+        "all-y'-m",
+        "all-y'-m'",
+        "all-m-y",
+        "all-m-y'",
+        "all-m'-y",
+        "all-m'-y'",
+        "no-y-m",
+        "no-y-m'",
+        "no-y'-m",
+        "no-y'-m'",
+        "some-y-m",
+        "some-y-m'",
+        "some-y'-m",
+        "some-y'-m'"
+      ],
+      "default": "no-y'-m"
+    },
+    "step": {
+      "type": "number",
+      "min": 0,
+      "max": 4,
+      "default": 0,
+      "step": 1
+    }
+  },
+  "plates": [
+    {
+      "id": "the-empty-board",
+      "label": {
+        "en": "Two Premisses about a story, and the two Diagrams with no marks.",
+        "es-MX": "Dos premisas sobre un cuento y los dos diagramas sin marcas."
+      },
+      "params": {
+        "tale": "serpent",
+        "step": 0
+      },
+      "file": "plates/the-empty-board.svg",
+      "format": "svg"
+    },
+    {
+      "id": "the-empty-cells",
+      "label": {
+        "en": "The two outer Cells of the North Half, and the two inner Cells of the East Half, each have an O.",
+        "es-MX": "Las dos celdas exteriores de la mitad norte y las dos interiores de la mitad este llevan una O."
+      },
+      "params": {
+        "tale": "serpent",
+        "step": 1
+      },
+      "file": "plates/the-empty-cells.svg",
+      "format": "svg"
+    },
+    {
+      "id": "the-full-cell",
+      "label": {
+        "en": "An I stands in the inner North-West Cell, the only one of the inner North Half that is still free.",
+        "es-MX": "Hay una I en la celda interior noroeste, la única de la mitad norte interior que sigue libre."
+      },
+      "params": {
+        "tale": "serpent",
+        "step": 2
+      },
+      "file": "plates/the-full-cell.svg",
+      "format": "svg"
+    },
+    {
+      "id": "the-smaller-board",
+      "label": {
+        "en": "On the smaller Diagram the North-West Cell has an I and the North-East an O.",
+        "es-MX": "En el diagrama menor la celda noroeste lleva una I y la noreste una O."
+      },
+      "params": {
+        "tale": "serpent",
+        "step": 3
+      },
+      "file": "plates/the-smaller-board.svg",
+      "format": "svg"
+    },
+    {
+      "id": "the-conclusion",
+      "label": {
+        "en": "The Conclusion under both Diagrams: that story is totally devoid of interest.",
+        "es-MX": "La conclusión bajo los dos diagramas: ese cuento carece por completo de interés."
+      },
+      "params": {
+        "tale": "serpent",
+        "step": 4
+      },
+      "file": "plates/the-conclusion.svg",
+      "format": "svg"
+    }
+  ],
+  "accessibility": {
+    "summary": {
+      "en": "A square board of eight cells and a smaller one of four. Two Premisses put marks on the larger: an O in each cell they empty, an I where they say something is. What the marks say of x and y alone goes to the smaller board and is the Conclusion.",
+      "es-MX": "Un tablero cuadrado de ocho celdas y otro menor de cuatro. Dos premisas ponen marcas en el mayor: una O en cada celda que vacían, una I donde dicen que hay algo. Lo que las marcas dicen sólo de x e y pasa al tablero menor y es la conclusión."
+    },
+    "dataTable": true,
+    "reducedMotion": "instant"
+  }
+}

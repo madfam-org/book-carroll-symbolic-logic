@@ -1,0 +1,2265 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "boards",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "renderTier": "svg",
+  "usesWasm": false,
+  "aspectRatio": "200/200",
+  "minHeightPx": 220,
+  "maxPayloadKb": 224,
+  "parameters": {
+    "board": {
+      "type": "enum",
+      "values": [
+        "b-empty",
+        "b-i-a",
+        "b-i-b",
+        "b-i-c",
+        "b-i-d",
+        "b-o-a",
+        "b-o-a-i-b",
+        "b-o-a-i-b-c",
+        "b-o-a-i-c",
+        "b-o-b",
+        "b-o-b-i-a",
+        "b-o-b-i-a-d",
+        "b-o-c",
+        "b-o-c-i-a",
+        "b-o-d",
+        "b-o-d-i-b",
+        "bc-i-a",
+        "bc-i-a-b",
+        "bc-i-a-c",
+        "bc-i-ab",
+        "bc-i-ac",
+        "bc-i-b",
+        "bc-i-b-d",
+        "bc-i-bd",
+        "bc-i-c",
+        "bc-i-c-d",
+        "bc-i-cd",
+        "bc-i-d",
+        "bc-o-a",
+        "bc-o-a-i-b",
+        "bc-o-a-i-c",
+        "bc-o-ab",
+        "bc-o-ac",
+        "bc-o-b",
+        "bc-o-b-i-a",
+        "bc-o-b-i-d",
+        "bc-o-bd",
+        "bc-o-c",
+        "bc-o-c-i-a",
+        "bc-o-c-i-d",
+        "bc-o-cd",
+        "bc-o-d",
+        "bc-o-d-i-b",
+        "bc-o-d-i-c",
+        "br-o-b-i-a",
+        "t-empty",
+        "t-i-ac-ef",
+        "t-i-ef",
+        "t-i-ef-eg",
+        "t-o-ab",
+        "t-o-ab-i-c",
+        "t-o-ab-i-d",
+        "t-o-ab-i-ef-eg",
+        "t-o-abc-i-d",
+        "t-o-abc-i-ef",
+        "t-o-abd-i-c",
+        "t-o-abd-i-c-ef",
+        "t-o-abdg-i-ef",
+        "t-o-abdh-i-c",
+        "t-o-abeg-i-c",
+        "t-o-abeg-i-c-f",
+        "t-o-abeg-i-f",
+        "t-o-abeg-i-fh",
+        "t-o-abfh",
+        "t-o-abfh-i-cd",
+        "t-o-abfh-i-d-e",
+        "t-o-abfh-i-e",
+        "t-o-abfh-i-eg",
+        "t-o-ac-i-b-eg",
+        "t-o-ac-i-d",
+        "t-o-ac-i-d-eg",
+        "t-o-ac-i-ef",
+        "t-o-acd-i-b",
+        "t-o-acd-i-eg",
+        "t-o-acef",
+        "t-o-acef-i-b-g",
+        "t-o-acef-i-g",
+        "t-o-acfh-i-b",
+        "t-o-acfh-i-bd",
+        "t-o-acfh-i-e",
+        "t-o-acgh",
+        "t-o-acgh-i-bd-ef",
+        "t-o-acgh-i-e",
+        "t-o-acgh-i-ef",
+        "t-o-bcd-i-a",
+        "t-o-bcd-i-fh",
+        "t-o-bd-i-a",
+        "t-o-bd-i-a-fh",
+        "t-o-bd-i-c-fh",
+        "t-o-bd-i-ef-fh",
+        "t-o-bd-i-gh",
+        "t-o-bdef-i-h",
+        "t-o-bdgh-i-ac",
+        "t-o-bdgh-i-c-f",
+        "t-o-bdgh-i-ef",
+        "t-o-cd",
+        "t-o-cdeg",
+        "t-o-cdeg-i-a",
+        "t-o-cdeg-i-h",
+        "t-o-cdfh",
+        "t-o-cdfh-i-b",
+        "t-o-cdfh-i-eg",
+        "t-o-cdfh-i-g",
+        "t-o-cdg-i-a",
+        "t-o-ceg-i-a-h",
+        "t-o-ef-i-ab-ac",
+        "t-o-ef-i-ab-bd",
+        "t-o-ef-i-ac",
+        "t-o-ef-i-ac-gh",
+        "t-o-ef-i-bd",
+        "t-o-ef-i-g",
+        "t-o-ef-i-h",
+        "t-o-efg",
+        "t-o-efg-i-ab",
+        "t-o-efg-i-ab-ac",
+        "t-o-efg-i-ac",
+        "t-o-efg-i-h",
+        "t-o-efh-i-bd",
+        "t-o-eg",
+        "t-o-eg-i-ac-f",
+        "t-o-eg-i-cd",
+        "t-o-eg-i-f",
+        "t-o-eg-i-h",
+        "t-o-egh",
+        "t-o-egh-i-ac",
+        "t-o-fgh",
+        "t-o-fgh-i-cd",
+        "t-o-fgh-i-e",
+        "t-o-fh-i-ab-eg",
+        "t-o-fh-i-bd-cd",
+        "t-o-fh-i-cd",
+        "t-o-fh-i-e",
+        "t-o-gh",
+        "t-o-gh-i-ac-ef",
+        "t-o-gh-i-e",
+        "t-o-gh-i-e-ef",
+        "t-o-gh-i-f",
+        "tc-i-ab",
+        "tc-i-ac",
+        "tc-i-bd",
+        "tc-i-cd",
+        "tc-i-ef",
+        "tc-i-eg",
+        "tc-i-fh",
+        "tc-i-gh",
+        "tc-o-ab",
+        "tc-o-ab-i-cd",
+        "tc-o-ab-i-ef",
+        "tc-o-ac",
+        "tc-o-ac-i-bd",
+        "tc-o-ac-i-eg",
+        "tc-o-bd",
+        "tc-o-bd-i-ac",
+        "tc-o-bd-i-fh",
+        "tc-o-cd",
+        "tc-o-cd-i-ab",
+        "tc-o-cd-i-gh",
+        "tc-o-ef",
+        "tc-o-ef-i-ab",
+        "tc-o-ef-i-gh",
+        "tc-o-eg",
+        "tc-o-eg-i-ac",
+        "tc-o-eg-i-fh",
+        "tc-o-fh",
+        "tc-o-fh-i-bd",
+        "tc-o-fh-i-eg",
+        "tc-o-gh",
+        "tc-o-gh-i-cd",
+        "tc-o-gh-i-ef",
+        "tr-o-ab-i-ef",
+        "tr-o-abfh-i-e",
+        "tr-o-fh"
+      ],
+      "default": "t-empty"
+    }
+  },
+  "plates": [
+    {
+      "id": "b-empty",
+      "label": {
+        "en": "Smaller Diagram, with no marks.",
+        "es-MX": "Diagrama menor, sin marcas."
+      },
+      "params": {
+        "board": "b-empty"
+      },
+      "file": "plates/b-empty.svg",
+      "format": "svg"
+    },
+    {
+      "id": "b-i-a",
+      "label": {
+        "en": "Smaller Diagram, occupied: xy.",
+        "es-MX": "Diagrama menor, ocupadas: xy."
+      },
+      "params": {
+        "board": "b-i-a"
+      },
+      "file": "plates/b-i-a.svg",
+      "format": "svg"
+    },
+    {
+      "id": "b-i-b",
+      "label": {
+        "en": "Smaller Diagram, occupied: xy′.",
+        "es-MX": "Diagrama menor, ocupadas: xy′."
+      },
+      "params": {
+        "board": "b-i-b"
+      },
+      "file": "plates/b-i-b.svg",
+      "format": "svg"
+    },
+    {
+      "id": "b-i-c",
+      "label": {
+        "en": "Smaller Diagram, occupied: x′y.",
+        "es-MX": "Diagrama menor, ocupadas: x′y."
+      },
+      "params": {
+        "board": "b-i-c"
+      },
+      "file": "plates/b-i-c.svg",
+      "format": "svg"
+    },
+    {
+      "id": "b-i-d",
+      "label": {
+        "en": "Smaller Diagram, occupied: x′y′.",
+        "es-MX": "Diagrama menor, ocupadas: x′y′."
+      },
+      "params": {
+        "board": "b-i-d"
+      },
+      "file": "plates/b-i-d.svg",
+      "format": "svg"
+    },
+    {
+      "id": "b-o-a",
+      "label": {
+        "en": "Smaller Diagram, empty: xy.",
+        "es-MX": "Diagrama menor, vacías: xy."
+      },
+      "params": {
+        "board": "b-o-a"
+      },
+      "file": "plates/b-o-a.svg",
+      "format": "svg"
+    },
+    {
+      "id": "b-o-a-i-b",
+      "label": {
+        "en": "Smaller Diagram, empty: xy; occupied: xy′.",
+        "es-MX": "Diagrama menor, vacías: xy; ocupadas: xy′."
+      },
+      "params": {
+        "board": "b-o-a-i-b"
+      },
+      "file": "plates/b-o-a-i-b.svg",
+      "format": "svg"
+    },
+    {
+      "id": "b-o-a-i-b-c",
+      "label": {
+        "en": "Smaller Diagram, empty: xy; occupied: xy′ and x′y.",
+        "es-MX": "Diagrama menor, vacías: xy; ocupadas: xy′ y x′y."
+      },
+      "params": {
+        "board": "b-o-a-i-b-c"
+      },
+      "file": "plates/b-o-a-i-b-c.svg",
+      "format": "svg"
+    },
+    {
+      "id": "b-o-a-i-c",
+      "label": {
+        "en": "Smaller Diagram, empty: xy; occupied: x′y.",
+        "es-MX": "Diagrama menor, vacías: xy; ocupadas: x′y."
+      },
+      "params": {
+        "board": "b-o-a-i-c"
+      },
+      "file": "plates/b-o-a-i-c.svg",
+      "format": "svg"
+    },
+    {
+      "id": "b-o-b",
+      "label": {
+        "en": "Smaller Diagram, empty: xy′.",
+        "es-MX": "Diagrama menor, vacías: xy′."
+      },
+      "params": {
+        "board": "b-o-b"
+      },
+      "file": "plates/b-o-b.svg",
+      "format": "svg"
+    },
+    {
+      "id": "b-o-b-i-a",
+      "label": {
+        "en": "Smaller Diagram, empty: xy′; occupied: xy.",
+        "es-MX": "Diagrama menor, vacías: xy′; ocupadas: xy."
+      },
+      "params": {
+        "board": "b-o-b-i-a"
+      },
+      "file": "plates/b-o-b-i-a.svg",
+      "format": "svg"
+    },
+    {
+      "id": "b-o-b-i-a-d",
+      "label": {
+        "en": "Smaller Diagram, empty: xy′; occupied: xy and x′y′.",
+        "es-MX": "Diagrama menor, vacías: xy′; ocupadas: xy y x′y′."
+      },
+      "params": {
+        "board": "b-o-b-i-a-d"
+      },
+      "file": "plates/b-o-b-i-a-d.svg",
+      "format": "svg"
+    },
+    {
+      "id": "b-o-c",
+      "label": {
+        "en": "Smaller Diagram, empty: x′y.",
+        "es-MX": "Diagrama menor, vacías: x′y."
+      },
+      "params": {
+        "board": "b-o-c"
+      },
+      "file": "plates/b-o-c.svg",
+      "format": "svg"
+    },
+    {
+      "id": "b-o-c-i-a",
+      "label": {
+        "en": "Smaller Diagram, empty: x′y; occupied: xy.",
+        "es-MX": "Diagrama menor, vacías: x′y; ocupadas: xy."
+      },
+      "params": {
+        "board": "b-o-c-i-a"
+      },
+      "file": "plates/b-o-c-i-a.svg",
+      "format": "svg"
+    },
+    {
+      "id": "b-o-d",
+      "label": {
+        "en": "Smaller Diagram, empty: x′y′.",
+        "es-MX": "Diagrama menor, vacías: x′y′."
+      },
+      "params": {
+        "board": "b-o-d"
+      },
+      "file": "plates/b-o-d.svg",
+      "format": "svg"
+    },
+    {
+      "id": "b-o-d-i-b",
+      "label": {
+        "en": "Smaller Diagram, empty: x′y′; occupied: xy′.",
+        "es-MX": "Diagrama menor, vacías: x′y′; ocupadas: xy′."
+      },
+      "params": {
+        "board": "b-o-d-i-b"
+      },
+      "file": "plates/b-o-d-i-b.svg",
+      "format": "svg"
+    },
+    {
+      "id": "bc-i-a",
+      "label": {
+        "en": "Smaller Diagram, occupied: xy.",
+        "es-MX": "Diagrama menor, ocupadas: xy."
+      },
+      "params": {
+        "board": "bc-i-a"
+      },
+      "file": "plates/bc-i-a.svg",
+      "format": "svg"
+    },
+    {
+      "id": "bc-i-a-b",
+      "label": {
+        "en": "Smaller Diagram, occupied: xy and xy′.",
+        "es-MX": "Diagrama menor, ocupadas: xy y xy′."
+      },
+      "params": {
+        "board": "bc-i-a-b"
+      },
+      "file": "plates/bc-i-a-b.svg",
+      "format": "svg"
+    },
+    {
+      "id": "bc-i-a-c",
+      "label": {
+        "en": "Smaller Diagram, occupied: xy and x′y.",
+        "es-MX": "Diagrama menor, ocupadas: xy y x′y."
+      },
+      "params": {
+        "board": "bc-i-a-c"
+      },
+      "file": "plates/bc-i-a-c.svg",
+      "format": "svg"
+    },
+    {
+      "id": "bc-i-ab",
+      "label": {
+        "en": "Smaller Diagram, occupied: xy or xy′.",
+        "es-MX": "Diagrama menor, ocupadas: xy o xy′."
+      },
+      "params": {
+        "board": "bc-i-ab"
+      },
+      "file": "plates/bc-i-ab.svg",
+      "format": "svg"
+    },
+    {
+      "id": "bc-i-ac",
+      "label": {
+        "en": "Smaller Diagram, occupied: xy or x′y.",
+        "es-MX": "Diagrama menor, ocupadas: xy o x′y."
+      },
+      "params": {
+        "board": "bc-i-ac"
+      },
+      "file": "plates/bc-i-ac.svg",
+      "format": "svg"
+    },
+    {
+      "id": "bc-i-b",
+      "label": {
+        "en": "Smaller Diagram, occupied: xy′.",
+        "es-MX": "Diagrama menor, ocupadas: xy′."
+      },
+      "params": {
+        "board": "bc-i-b"
+      },
+      "file": "plates/bc-i-b.svg",
+      "format": "svg"
+    },
+    {
+      "id": "bc-i-b-d",
+      "label": {
+        "en": "Smaller Diagram, occupied: xy′ and x′y′.",
+        "es-MX": "Diagrama menor, ocupadas: xy′ y x′y′."
+      },
+      "params": {
+        "board": "bc-i-b-d"
+      },
+      "file": "plates/bc-i-b-d.svg",
+      "format": "svg"
+    },
+    {
+      "id": "bc-i-bd",
+      "label": {
+        "en": "Smaller Diagram, occupied: xy′ or x′y′.",
+        "es-MX": "Diagrama menor, ocupadas: xy′ o x′y′."
+      },
+      "params": {
+        "board": "bc-i-bd"
+      },
+      "file": "plates/bc-i-bd.svg",
+      "format": "svg"
+    },
+    {
+      "id": "bc-i-c",
+      "label": {
+        "en": "Smaller Diagram, occupied: x′y.",
+        "es-MX": "Diagrama menor, ocupadas: x′y."
+      },
+      "params": {
+        "board": "bc-i-c"
+      },
+      "file": "plates/bc-i-c.svg",
+      "format": "svg"
+    },
+    {
+      "id": "bc-i-c-d",
+      "label": {
+        "en": "Smaller Diagram, occupied: x′y and x′y′.",
+        "es-MX": "Diagrama menor, ocupadas: x′y y x′y′."
+      },
+      "params": {
+        "board": "bc-i-c-d"
+      },
+      "file": "plates/bc-i-c-d.svg",
+      "format": "svg"
+    },
+    {
+      "id": "bc-i-cd",
+      "label": {
+        "en": "Smaller Diagram, occupied: x′y or x′y′.",
+        "es-MX": "Diagrama menor, ocupadas: x′y o x′y′."
+      },
+      "params": {
+        "board": "bc-i-cd"
+      },
+      "file": "plates/bc-i-cd.svg",
+      "format": "svg"
+    },
+    {
+      "id": "bc-i-d",
+      "label": {
+        "en": "Smaller Diagram, occupied: x′y′.",
+        "es-MX": "Diagrama menor, ocupadas: x′y′."
+      },
+      "params": {
+        "board": "bc-i-d"
+      },
+      "file": "plates/bc-i-d.svg",
+      "format": "svg"
+    },
+    {
+      "id": "bc-o-a",
+      "label": {
+        "en": "Smaller Diagram, empty: xy.",
+        "es-MX": "Diagrama menor, vacías: xy."
+      },
+      "params": {
+        "board": "bc-o-a"
+      },
+      "file": "plates/bc-o-a.svg",
+      "format": "svg"
+    },
+    {
+      "id": "bc-o-a-i-b",
+      "label": {
+        "en": "Smaller Diagram, empty: xy; occupied: xy′.",
+        "es-MX": "Diagrama menor, vacías: xy; ocupadas: xy′."
+      },
+      "params": {
+        "board": "bc-o-a-i-b"
+      },
+      "file": "plates/bc-o-a-i-b.svg",
+      "format": "svg"
+    },
+    {
+      "id": "bc-o-a-i-c",
+      "label": {
+        "en": "Smaller Diagram, empty: xy; occupied: x′y.",
+        "es-MX": "Diagrama menor, vacías: xy; ocupadas: x′y."
+      },
+      "params": {
+        "board": "bc-o-a-i-c"
+      },
+      "file": "plates/bc-o-a-i-c.svg",
+      "format": "svg"
+    },
+    {
+      "id": "bc-o-ab",
+      "label": {
+        "en": "Smaller Diagram, empty: xy and xy′.",
+        "es-MX": "Diagrama menor, vacías: xy y xy′."
+      },
+      "params": {
+        "board": "bc-o-ab"
+      },
+      "file": "plates/bc-o-ab.svg",
+      "format": "svg"
+    },
+    {
+      "id": "bc-o-ac",
+      "label": {
+        "en": "Smaller Diagram, empty: xy and x′y.",
+        "es-MX": "Diagrama menor, vacías: xy y x′y."
+      },
+      "params": {
+        "board": "bc-o-ac"
+      },
+      "file": "plates/bc-o-ac.svg",
+      "format": "svg"
+    },
+    {
+      "id": "bc-o-b",
+      "label": {
+        "en": "Smaller Diagram, empty: xy′.",
+        "es-MX": "Diagrama menor, vacías: xy′."
+      },
+      "params": {
+        "board": "bc-o-b"
+      },
+      "file": "plates/bc-o-b.svg",
+      "format": "svg"
+    },
+    {
+      "id": "bc-o-b-i-a",
+      "label": {
+        "en": "Smaller Diagram, empty: xy′; occupied: xy.",
+        "es-MX": "Diagrama menor, vacías: xy′; ocupadas: xy."
+      },
+      "params": {
+        "board": "bc-o-b-i-a"
+      },
+      "file": "plates/bc-o-b-i-a.svg",
+      "format": "svg"
+    },
+    {
+      "id": "bc-o-b-i-d",
+      "label": {
+        "en": "Smaller Diagram, empty: xy′; occupied: x′y′.",
+        "es-MX": "Diagrama menor, vacías: xy′; ocupadas: x′y′."
+      },
+      "params": {
+        "board": "bc-o-b-i-d"
+      },
+      "file": "plates/bc-o-b-i-d.svg",
+      "format": "svg"
+    },
+    {
+      "id": "bc-o-bd",
+      "label": {
+        "en": "Smaller Diagram, empty: xy′ and x′y′.",
+        "es-MX": "Diagrama menor, vacías: xy′ y x′y′."
+      },
+      "params": {
+        "board": "bc-o-bd"
+      },
+      "file": "plates/bc-o-bd.svg",
+      "format": "svg"
+    },
+    {
+      "id": "bc-o-c",
+      "label": {
+        "en": "Smaller Diagram, empty: x′y.",
+        "es-MX": "Diagrama menor, vacías: x′y."
+      },
+      "params": {
+        "board": "bc-o-c"
+      },
+      "file": "plates/bc-o-c.svg",
+      "format": "svg"
+    },
+    {
+      "id": "bc-o-c-i-a",
+      "label": {
+        "en": "Smaller Diagram, empty: x′y; occupied: xy.",
+        "es-MX": "Diagrama menor, vacías: x′y; ocupadas: xy."
+      },
+      "params": {
+        "board": "bc-o-c-i-a"
+      },
+      "file": "plates/bc-o-c-i-a.svg",
+      "format": "svg"
+    },
+    {
+      "id": "bc-o-c-i-d",
+      "label": {
+        "en": "Smaller Diagram, empty: x′y; occupied: x′y′.",
+        "es-MX": "Diagrama menor, vacías: x′y; ocupadas: x′y′."
+      },
+      "params": {
+        "board": "bc-o-c-i-d"
+      },
+      "file": "plates/bc-o-c-i-d.svg",
+      "format": "svg"
+    },
+    {
+      "id": "bc-o-cd",
+      "label": {
+        "en": "Smaller Diagram, empty: x′y and x′y′.",
+        "es-MX": "Diagrama menor, vacías: x′y y x′y′."
+      },
+      "params": {
+        "board": "bc-o-cd"
+      },
+      "file": "plates/bc-o-cd.svg",
+      "format": "svg"
+    },
+    {
+      "id": "bc-o-d",
+      "label": {
+        "en": "Smaller Diagram, empty: x′y′.",
+        "es-MX": "Diagrama menor, vacías: x′y′."
+      },
+      "params": {
+        "board": "bc-o-d"
+      },
+      "file": "plates/bc-o-d.svg",
+      "format": "svg"
+    },
+    {
+      "id": "bc-o-d-i-b",
+      "label": {
+        "en": "Smaller Diagram, empty: x′y′; occupied: xy′.",
+        "es-MX": "Diagrama menor, vacías: x′y′; ocupadas: xy′."
+      },
+      "params": {
+        "board": "bc-o-d-i-b"
+      },
+      "file": "plates/bc-o-d-i-b.svg",
+      "format": "svg"
+    },
+    {
+      "id": "bc-o-d-i-c",
+      "label": {
+        "en": "Smaller Diagram, empty: x′y′; occupied: x′y.",
+        "es-MX": "Diagrama menor, vacías: x′y′; ocupadas: x′y."
+      },
+      "params": {
+        "board": "bc-o-d-i-c"
+      },
+      "file": "plates/bc-o-d-i-c.svg",
+      "format": "svg"
+    },
+    {
+      "id": "br-o-b-i-a",
+      "label": {
+        "en": "Smaller Diagram, empty: xy′; occupied: xy.",
+        "es-MX": "Diagrama menor, vacías: xy′; ocupadas: xy."
+      },
+      "params": {
+        "board": "br-o-b-i-a"
+      },
+      "file": "plates/br-o-b-i-a.svg",
+      "format": "svg"
+    },
+    {
+      "id": "t-empty",
+      "label": {
+        "en": "Larger Diagram, with no marks.",
+        "es-MX": "Diagrama mayor, sin marcas."
+      },
+      "params": {
+        "board": "t-empty"
+      },
+      "file": "plates/t-empty.svg",
+      "format": "svg"
+    },
+    {
+      "id": "t-i-ac-ef",
+      "label": {
+        "en": "Larger Diagram, occupied: xym′ or x′ym′ and xym or xy′m.",
+        "es-MX": "Diagrama mayor, ocupadas: xym′ o x′ym′ y xym o xy′m."
+      },
+      "params": {
+        "board": "t-i-ac-ef"
+      },
+      "file": "plates/t-i-ac-ef.svg",
+      "format": "svg"
+    },
+    {
+      "id": "t-i-ef",
+      "label": {
+        "en": "Larger Diagram, occupied: xym or xy′m.",
+        "es-MX": "Diagrama mayor, ocupadas: xym o xy′m."
+      },
+      "params": {
+        "board": "t-i-ef"
+      },
+      "file": "plates/t-i-ef.svg",
+      "format": "svg"
+    },
+    {
+      "id": "t-i-ef-eg",
+      "label": {
+        "en": "Larger Diagram, occupied: xym or xy′m and xym or x′ym.",
+        "es-MX": "Diagrama mayor, ocupadas: xym o xy′m y xym o x′ym."
+      },
+      "params": {
+        "board": "t-i-ef-eg"
+      },
+      "file": "plates/t-i-ef-eg.svg",
+      "format": "svg"
+    },
+    {
+      "id": "t-o-ab",
+      "label": {
+        "en": "Larger Diagram, empty: xym′ and xy′m′.",
+        "es-MX": "Diagrama mayor, vacías: xym′ y xy′m′."
+      },
+      "params": {
+        "board": "t-o-ab"
+      },
+      "file": "plates/t-o-ab.svg",
+      "format": "svg"
+    },
+    {
+      "id": "t-o-ab-i-c",
+      "label": {
+        "en": "Larger Diagram, empty: xym′ and xy′m′; occupied: x′ym′.",
+        "es-MX": "Diagrama mayor, vacías: xym′ y xy′m′; ocupadas: x′ym′."
+      },
+      "params": {
+        "board": "t-o-ab-i-c"
+      },
+      "file": "plates/t-o-ab-i-c.svg",
+      "format": "svg"
+    },
+    {
+      "id": "t-o-ab-i-d",
+      "label": {
+        "en": "Larger Diagram, empty: xym′ and xy′m′; occupied: x′y′m′.",
+        "es-MX": "Diagrama mayor, vacías: xym′ y xy′m′; ocupadas: x′y′m′."
+      },
+      "params": {
+        "board": "t-o-ab-i-d"
+      },
+      "file": "plates/t-o-ab-i-d.svg",
+      "format": "svg"
+    },
+    {
+      "id": "t-o-ab-i-ef-eg",
+      "label": {
+        "en": "Larger Diagram, empty: xym′ and xy′m′; occupied: xym or xy′m and xym or x′ym.",
+        "es-MX": "Diagrama mayor, vacías: xym′ y xy′m′; ocupadas: xym o xy′m y xym o x′ym."
+      },
+      "params": {
+        "board": "t-o-ab-i-ef-eg"
+      },
+      "file": "plates/t-o-ab-i-ef-eg.svg",
+      "format": "svg"
+    },
+    {
+      "id": "t-o-abc-i-d",
+      "label": {
+        "en": "Larger Diagram, empty: xym′, xy′m′ and x′ym′; occupied: x′y′m′.",
+        "es-MX": "Diagrama mayor, vacías: xym′, xy′m′ y x′ym′; ocupadas: x′y′m′."
+      },
+      "params": {
+        "board": "t-o-abc-i-d"
+      },
+      "file": "plates/t-o-abc-i-d.svg",
+      "format": "svg"
+    },
+    {
+      "id": "t-o-abc-i-ef",
+      "label": {
+        "en": "Larger Diagram, empty: xym′, xy′m′ and x′ym′; occupied: xym or xy′m.",
+        "es-MX": "Diagrama mayor, vacías: xym′, xy′m′ y x′ym′; ocupadas: xym o xy′m."
+      },
+      "params": {
+        "board": "t-o-abc-i-ef"
+      },
+      "file": "plates/t-o-abc-i-ef.svg",
+      "format": "svg"
+    },
+    {
+      "id": "t-o-abd-i-c",
+      "label": {
+        "en": "Larger Diagram, empty: xym′, xy′m′ and x′y′m′; occupied: x′ym′.",
+        "es-MX": "Diagrama mayor, vacías: xym′, xy′m′ y x′y′m′; ocupadas: x′ym′."
+      },
+      "params": {
+        "board": "t-o-abd-i-c"
+      },
+      "file": "plates/t-o-abd-i-c.svg",
+      "format": "svg"
+    },
+    {
+      "id": "t-o-abd-i-c-ef",
+      "label": {
+        "en": "Larger Diagram, empty: xym′, xy′m′ and x′y′m′; occupied: x′ym′ and xym or xy′m.",
+        "es-MX": "Diagrama mayor, vacías: xym′, xy′m′ y x′y′m′; ocupadas: x′ym′ y xym o xy′m."
+      },
+      "params": {
+        "board": "t-o-abd-i-c-ef"
+      },
+      "file": "plates/t-o-abd-i-c-ef.svg",
+      "format": "svg"
+    },
+    {
+      "id": "t-o-abdg-i-ef",
+      "label": {
+        "en": "Larger Diagram, empty: xym′, xy′m′, x′y′m′ and x′ym; occupied: xym or xy′m.",
+        "es-MX": "Diagrama mayor, vacías: xym′, xy′m′, x′y′m′ y x′ym; ocupadas: xym o xy′m."
+      },
+      "params": {
+        "board": "t-o-abdg-i-ef"
+      },
+      "file": "plates/t-o-abdg-i-ef.svg",
+      "format": "svg"
+    },
+    {
+      "id": "t-o-abdh-i-c",
+      "label": {
+        "en": "Larger Diagram, empty: xym′, xy′m′, x′y′m′ and x′y′m; occupied: x′ym′.",
+        "es-MX": "Diagrama mayor, vacías: xym′, xy′m′, x′y′m′ y x′y′m; ocupadas: x′ym′."
+      },
+      "params": {
+        "board": "t-o-abdh-i-c"
+      },
+      "file": "plates/t-o-abdh-i-c.svg",
+      "format": "svg"
+    },
+    {
+      "id": "t-o-abeg-i-c",
+      "label": {
+        "en": "Larger Diagram, empty: xym′, xy′m′, xym and x′ym; occupied: x′ym′.",
+        "es-MX": "Diagrama mayor, vacías: xym′, xy′m′, xym y x′ym; ocupadas: x′ym′."
+      },
+      "params": {
+        "board": "t-o-abeg-i-c"
+      },
+      "file": "plates/t-o-abeg-i-c.svg",
+      "format": "svg"
+    },
+    {
+      "id": "t-o-abeg-i-c-f",
+      "label": {
+        "en": "Larger Diagram, empty: xym′, xy′m′, xym and x′ym; occupied: x′ym′ and xy′m.",
+        "es-MX": "Diagrama mayor, vacías: xym′, xy′m′, xym y x′ym; ocupadas: x′ym′ y xy′m."
+      },
+      "params": {
+        "board": "t-o-abeg-i-c-f"
+      },
+      "file": "plates/t-o-abeg-i-c-f.svg",
+      "format": "svg"
+    },
+    {
+      "id": "t-o-abeg-i-f",
+      "label": {
+        "en": "Larger Diagram, empty: xym′, xy′m′, xym and x′ym; occupied: xy′m.",
+        "es-MX": "Diagrama mayor, vacías: xym′, xy′m′, xym y x′ym; ocupadas: xy′m."
+      },
+      "params": {
+        "board": "t-o-abeg-i-f"
+      },
+      "file": "plates/t-o-abeg-i-f.svg",
+      "format": "svg"
+    },
+    {
+      "id": "t-o-abeg-i-fh",
+      "label": {
+        "en": "Larger Diagram, empty: xym′, xy′m′, xym and x′ym; occupied: xy′m or x′y′m.",
+        "es-MX": "Diagrama mayor, vacías: xym′, xy′m′, xym y x′ym; ocupadas: xy′m o x′y′m."
+      },
+      "params": {
+        "board": "t-o-abeg-i-fh"
+      },
+      "file": "plates/t-o-abeg-i-fh.svg",
+      "format": "svg"
+    },
+    {
+      "id": "t-o-abfh",
+      "label": {
+        "en": "Larger Diagram, empty: xym′, xy′m′, xy′m and x′y′m.",
+        "es-MX": "Diagrama mayor, vacías: xym′, xy′m′, xy′m y x′y′m."
+      },
+      "params": {
+        "board": "t-o-abfh"
+      },
+      "file": "plates/t-o-abfh.svg",
+      "format": "svg"
+    },
+    {
+      "id": "t-o-abfh-i-cd",
+      "label": {
+        "en": "Larger Diagram, empty: xym′, xy′m′, xy′m and x′y′m; occupied: x′ym′ or x′y′m′.",
+        "es-MX": "Diagrama mayor, vacías: xym′, xy′m′, xy′m y x′y′m; ocupadas: x′ym′ o x′y′m′."
+      },
+      "params": {
+        "board": "t-o-abfh-i-cd"
+      },
+      "file": "plates/t-o-abfh-i-cd.svg",
+      "format": "svg"
+    },
+    {
+      "id": "t-o-abfh-i-d-e",
+      "label": {
+        "en": "Larger Diagram, empty: xym′, xy′m′, xy′m and x′y′m; occupied: x′y′m′ and xym.",
+        "es-MX": "Diagrama mayor, vacías: xym′, xy′m′, xy′m y x′y′m; ocupadas: x′y′m′ y xym."
+      },
+      "params": {
+        "board": "t-o-abfh-i-d-e"
+      },
+      "file": "plates/t-o-abfh-i-d-e.svg",
+      "format": "svg"
+    },
+    {
+      "id": "t-o-abfh-i-e",
+      "label": {
+        "en": "Larger Diagram, empty: xym′, xy′m′, xy′m and x′y′m; occupied: xym.",
+        "es-MX": "Diagrama mayor, vacías: xym′, xy′m′, xy′m y x′y′m; ocupadas: xym."
+      },
+      "params": {
+        "board": "t-o-abfh-i-e"
+      },
+      "file": "plates/t-o-abfh-i-e.svg",
+      "format": "svg"
+    },
+    {
+      "id": "t-o-abfh-i-eg",
+      "label": {
+        "en": "Larger Diagram, empty: xym′, xy′m′, xy′m and x′y′m; occupied: xym or x′ym.",
+        "es-MX": "Diagrama mayor, vacías: xym′, xy′m′, xy′m y x′y′m; ocupadas: xym o x′ym."
+      },
+      "params": {
+        "board": "t-o-abfh-i-eg"
+      },
+      "file": "plates/t-o-abfh-i-eg.svg",
+      "format": "svg"
+    },
+    {
+      "id": "t-o-ac-i-b-eg",
+      "label": {
+        "en": "Larger Diagram, empty: xym′ and x′ym′; occupied: xy′m′ and xym or x′ym.",
+        "es-MX": "Diagrama mayor, vacías: xym′ y x′ym′; ocupadas: xy′m′ y xym o x′ym."
+      },
+      "params": {
+        "board": "t-o-ac-i-b-eg"
+      },
+      "file": "plates/t-o-ac-i-b-eg.svg",
+      "format": "svg"
+    },
+    {
+      "id": "t-o-ac-i-d",
+      "label": {
+        "en": "Larger Diagram, empty: xym′ and x′ym′; occupied: x′y′m′.",
+        "es-MX": "Diagrama mayor, vacías: xym′ y x′ym′; ocupadas: x′y′m′."
+      },
+      "params": {
+        "board": "t-o-ac-i-d"
+      },
+      "file": "plates/t-o-ac-i-d.svg",
+      "format": "svg"
+    },
+    {
+      "id": "t-o-ac-i-d-eg",
+      "label": {
+        "en": "Larger Diagram, empty: xym′ and x′ym′; occupied: x′y′m′ and xym or x′ym.",
+        "es-MX": "Diagrama mayor, vacías: xym′ y x′ym′; ocupadas: x′y′m′ y xym o x′ym."
+      },
+      "params": {
+        "board": "t-o-ac-i-d-eg"
+      },
+      "file": "plates/t-o-ac-i-d-eg.svg",
+      "format": "svg"
+    },
+    {
+      "id": "t-o-ac-i-ef",
+      "label": {
+        "en": "Larger Diagram, empty: xym′ and x′ym′; occupied: xym or xy′m.",
+        "es-MX": "Diagrama mayor, vacías: xym′ y x′ym′; ocupadas: xym o xy′m."
+      },
+      "params": {
+        "board": "t-o-ac-i-ef"
+      },
+      "file": "plates/t-o-ac-i-ef.svg",
+      "format": "svg"
+    },
+    {
+      "id": "t-o-acd-i-b",
+      "label": {
+        "en": "Larger Diagram, empty: xym′, x′ym′ and x′y′m′; occupied: xy′m′.",
+        "es-MX": "Diagrama mayor, vacías: xym′, x′ym′ y x′y′m′; ocupadas: xy′m′."
+      },
+      "params": {
+        "board": "t-o-acd-i-b"
+      },
+      "file": "plates/t-o-acd-i-b.svg",
+      "format": "svg"
+    },
+    {
+      "id": "t-o-acd-i-eg",
+      "label": {
+        "en": "Larger Diagram, empty: xym′, x′ym′ and x′y′m′; occupied: xym or x′ym.",
+        "es-MX": "Diagrama mayor, vacías: xym′, x′ym′ y x′y′m′; ocupadas: xym o x′ym."
+      },
+      "params": {
+        "board": "t-o-acd-i-eg"
+      },
+      "file": "plates/t-o-acd-i-eg.svg",
+      "format": "svg"
+    },
+    {
+      "id": "t-o-acef",
+      "label": {
+        "en": "Larger Diagram, empty: xym′, x′ym′, xym and xy′m.",
+        "es-MX": "Diagrama mayor, vacías: xym′, x′ym′, xym y xy′m."
+      },
+      "params": {
+        "board": "t-o-acef"
+      },
+      "file": "plates/t-o-acef.svg",
+      "format": "svg"
+    },
+    {
+      "id": "t-o-acef-i-b-g",
+      "label": {
+        "en": "Larger Diagram, empty: xym′, x′ym′, xym and xy′m; occupied: xy′m′ and x′ym.",
+        "es-MX": "Diagrama mayor, vacías: xym′, x′ym′, xym y xy′m; ocupadas: xy′m′ y x′ym."
+      },
+      "params": {
+        "board": "t-o-acef-i-b-g"
+      },
+      "file": "plates/t-o-acef-i-b-g.svg",
+      "format": "svg"
+    },
+    {
+      "id": "t-o-acef-i-g",
+      "label": {
+        "en": "Larger Diagram, empty: xym′, x′ym′, xym and xy′m; occupied: x′ym.",
+        "es-MX": "Diagrama mayor, vacías: xym′, x′ym′, xym y xy′m; ocupadas: x′ym."
+      },
+      "params": {
+        "board": "t-o-acef-i-g"
+      },
+      "file": "plates/t-o-acef-i-g.svg",
+      "format": "svg"
+    },
+    {
+      "id": "t-o-acfh-i-b",
+      "label": {
+        "en": "Larger Diagram, empty: xym′, x′ym′, xy′m and x′y′m; occupied: xy′m′.",
+        "es-MX": "Diagrama mayor, vacías: xym′, x′ym′, xy′m y x′y′m; ocupadas: xy′m′."
+      },
+      "params": {
+        "board": "t-o-acfh-i-b"
+      },
+      "file": "plates/t-o-acfh-i-b.svg",
+      "format": "svg"
+    },
+    {
+      "id": "t-o-acfh-i-bd",
+      "label": {
+        "en": "Larger Diagram, empty: xym′, x′ym′, xy′m and x′y′m; occupied: xy′m′ or x′y′m′.",
+        "es-MX": "Diagrama mayor, vacías: xym′, x′ym′, xy′m y x′y′m; ocupadas: xy′m′ o x′y′m′."
+      },
+      "params": {
+        "board": "t-o-acfh-i-bd"
+      },
+      "file": "plates/t-o-acfh-i-bd.svg",
+      "format": "svg"
+    },
+    {
+      "id": "t-o-acfh-i-e",
+      "label": {
+        "en": "Larger Diagram, empty: xym′, x′ym′, xy′m and x′y′m; occupied: xym.",
+        "es-MX": "Diagrama mayor, vacías: xym′, x′ym′, xy′m y x′y′m; ocupadas: xym."
+      },
+      "params": {
+        "board": "t-o-acfh-i-e"
+      },
+      "file": "plates/t-o-acfh-i-e.svg",
+      "format": "svg"
+    },
+    {
+      "id": "t-o-acgh",
+      "label": {
+        "en": "Larger Diagram, empty: xym′, x′ym′, x′ym and x′y′m.",
+        "es-MX": "Diagrama mayor, vacías: xym′, x′ym′, x′ym y x′y′m."
+      },
+      "params": {
+        "board": "t-o-acgh"
+      },
+      "file": "plates/t-o-acgh.svg",
+      "format": "svg"
+    },
+    {
+      "id": "t-o-acgh-i-bd-ef",
+      "label": {
+        "en": "Larger Diagram, empty: xym′, x′ym′, x′ym and x′y′m; occupied: xy′m′ or x′y′m′ and xym or xy′m.",
+        "es-MX": "Diagrama mayor, vacías: xym′, x′ym′, x′ym y x′y′m; ocupadas: xy′m′ o x′y′m′ y xym o xy′m."
+      },
+      "params": {
+        "board": "t-o-acgh-i-bd-ef"
+      },
+      "file": "plates/t-o-acgh-i-bd-ef.svg",
+      "format": "svg"
+    },
+    {
+      "id": "t-o-acgh-i-e",
+      "label": {
+        "en": "Larger Diagram, empty: xym′, x′ym′, x′ym and x′y′m; occupied: xym.",
+        "es-MX": "Diagrama mayor, vacías: xym′, x′ym′, x′ym y x′y′m; ocupadas: xym."
+      },
+      "params": {
+        "board": "t-o-acgh-i-e"
+      },
+      "file": "plates/t-o-acgh-i-e.svg",
+      "format": "svg"
+    },
+    {
+      "id": "t-o-acgh-i-ef",
+      "label": {
+        "en": "Larger Diagram, empty: xym′, x′ym′, x′ym and x′y′m; occupied: xym or xy′m.",
+        "es-MX": "Diagrama mayor, vacías: xym′, x′ym′, x′ym y x′y′m; ocupadas: xym o xy′m."
+      },
+      "params": {
+        "board": "t-o-acgh-i-ef"
+      },
+      "file": "plates/t-o-acgh-i-ef.svg",
+      "format": "svg"
+    },
+    {
+      "id": "t-o-bcd-i-a",
+      "label": {
+        "en": "Larger Diagram, empty: xy′m′, x′ym′ and x′y′m′; occupied: xym′.",
+        "es-MX": "Diagrama mayor, vacías: xy′m′, x′ym′ y x′y′m′; ocupadas: xym′."
+      },
+      "params": {
+        "board": "t-o-bcd-i-a"
+      },
+      "file": "plates/t-o-bcd-i-a.svg",
+      "format": "svg"
+    },
+    {
+      "id": "t-o-bcd-i-fh",
+      "label": {
+        "en": "Larger Diagram, empty: xy′m′, x′ym′ and x′y′m′; occupied: xy′m or x′y′m.",
+        "es-MX": "Diagrama mayor, vacías: xy′m′, x′ym′ y x′y′m′; ocupadas: xy′m o x′y′m."
+      },
+      "params": {
+        "board": "t-o-bcd-i-fh"
+      },
+      "file": "plates/t-o-bcd-i-fh.svg",
+      "format": "svg"
+    },
+    {
+      "id": "t-o-bd-i-a",
+      "label": {
+        "en": "Larger Diagram, empty: xy′m′ and x′y′m′; occupied: xym′.",
+        "es-MX": "Diagrama mayor, vacías: xy′m′ y x′y′m′; ocupadas: xym′."
+      },
+      "params": {
+        "board": "t-o-bd-i-a"
+      },
+      "file": "plates/t-o-bd-i-a.svg",
+      "format": "svg"
+    },
+    {
+      "id": "t-o-bd-i-a-fh",
+      "label": {
+        "en": "Larger Diagram, empty: xy′m′ and x′y′m′; occupied: xym′ and xy′m or x′y′m.",
+        "es-MX": "Diagrama mayor, vacías: xy′m′ y x′y′m′; ocupadas: xym′ y xy′m o x′y′m."
+      },
+      "params": {
+        "board": "t-o-bd-i-a-fh"
+      },
+      "file": "plates/t-o-bd-i-a-fh.svg",
+      "format": "svg"
+    },
+    {
+      "id": "t-o-bd-i-c-fh",
+      "label": {
+        "en": "Larger Diagram, empty: xy′m′ and x′y′m′; occupied: x′ym′ and xy′m or x′y′m.",
+        "es-MX": "Diagrama mayor, vacías: xy′m′ y x′y′m′; ocupadas: x′ym′ y xy′m o x′y′m."
+      },
+      "params": {
+        "board": "t-o-bd-i-c-fh"
+      },
+      "file": "plates/t-o-bd-i-c-fh.svg",
+      "format": "svg"
+    },
+    {
+      "id": "t-o-bd-i-ef-fh",
+      "label": {
+        "en": "Larger Diagram, empty: xy′m′ and x′y′m′; occupied: xym or xy′m and xy′m or x′y′m.",
+        "es-MX": "Diagrama mayor, vacías: xy′m′ y x′y′m′; ocupadas: xym o xy′m y xy′m o x′y′m."
+      },
+      "params": {
+        "board": "t-o-bd-i-ef-fh"
+      },
+      "file": "plates/t-o-bd-i-ef-fh.svg",
+      "format": "svg"
+    },
+    {
+      "id": "t-o-bd-i-gh",
+      "label": {
+        "en": "Larger Diagram, empty: xy′m′ and x′y′m′; occupied: x′ym or x′y′m.",
+        "es-MX": "Diagrama mayor, vacías: xy′m′ y x′y′m′; ocupadas: x′ym o x′y′m."
+      },
+      "params": {
+        "board": "t-o-bd-i-gh"
+      },
+      "file": "plates/t-o-bd-i-gh.svg",
+      "format": "svg"
+    },
+    {
+      "id": "t-o-bdef-i-h",
+      "label": {
+        "en": "Larger Diagram, empty: xy′m′, x′y′m′, xym and xy′m; occupied: x′y′m.",
+        "es-MX": "Diagrama mayor, vacías: xy′m′, x′y′m′, xym y xy′m; ocupadas: x′y′m."
+      },
+      "params": {
+        "board": "t-o-bdef-i-h"
+      },
+      "file": "plates/t-o-bdef-i-h.svg",
+      "format": "svg"
+    },
+    {
+      "id": "t-o-bdgh-i-ac",
+      "label": {
+        "en": "Larger Diagram, empty: xy′m′, x′y′m′, x′ym and x′y′m; occupied: xym′ or x′ym′.",
+        "es-MX": "Diagrama mayor, vacías: xy′m′, x′y′m′, x′ym y x′y′m; ocupadas: xym′ o x′ym′."
+      },
+      "params": {
+        "board": "t-o-bdgh-i-ac"
+      },
+      "file": "plates/t-o-bdgh-i-ac.svg",
+      "format": "svg"
+    },
+    {
+      "id": "t-o-bdgh-i-c-f",
+      "label": {
+        "en": "Larger Diagram, empty: xy′m′, x′y′m′, x′ym and x′y′m; occupied: x′ym′ and xy′m.",
+        "es-MX": "Diagrama mayor, vacías: xy′m′, x′y′m′, x′ym y x′y′m; ocupadas: x′ym′ y xy′m."
+      },
+      "params": {
+        "board": "t-o-bdgh-i-c-f"
+      },
+      "file": "plates/t-o-bdgh-i-c-f.svg",
+      "format": "svg"
+    },
+    {
+      "id": "t-o-bdgh-i-ef",
+      "label": {
+        "en": "Larger Diagram, empty: xy′m′, x′y′m′, x′ym and x′y′m; occupied: xym or xy′m.",
+        "es-MX": "Diagrama mayor, vacías: xy′m′, x′y′m′, x′ym y x′y′m; ocupadas: xym o xy′m."
+      },
+      "params": {
+        "board": "t-o-bdgh-i-ef"
+      },
+      "file": "plates/t-o-bdgh-i-ef.svg",
+      "format": "svg"
+    },
+    {
+      "id": "t-o-cd",
+      "label": {
+        "en": "Larger Diagram, empty: x′ym′ and x′y′m′.",
+        "es-MX": "Diagrama mayor, vacías: x′ym′ y x′y′m′."
+      },
+      "params": {
+        "board": "t-o-cd"
+      },
+      "file": "plates/t-o-cd.svg",
+      "format": "svg"
+    },
+    {
+      "id": "t-o-cdeg",
+      "label": {
+        "en": "Larger Diagram, empty: x′ym′, x′y′m′, xym and x′ym.",
+        "es-MX": "Diagrama mayor, vacías: x′ym′, x′y′m′, xym y x′ym."
+      },
+      "params": {
+        "board": "t-o-cdeg"
+      },
+      "file": "plates/t-o-cdeg.svg",
+      "format": "svg"
+    },
+    {
+      "id": "t-o-cdeg-i-a",
+      "label": {
+        "en": "Larger Diagram, empty: x′ym′, x′y′m′, xym and x′ym; occupied: xym′.",
+        "es-MX": "Diagrama mayor, vacías: x′ym′, x′y′m′, xym y x′ym; ocupadas: xym′."
+      },
+      "params": {
+        "board": "t-o-cdeg-i-a"
+      },
+      "file": "plates/t-o-cdeg-i-a.svg",
+      "format": "svg"
+    },
+    {
+      "id": "t-o-cdeg-i-h",
+      "label": {
+        "en": "Larger Diagram, empty: x′ym′, x′y′m′, xym and x′ym; occupied: x′y′m.",
+        "es-MX": "Diagrama mayor, vacías: x′ym′, x′y′m′, xym y x′ym; ocupadas: x′y′m."
+      },
+      "params": {
+        "board": "t-o-cdeg-i-h"
+      },
+      "file": "plates/t-o-cdeg-i-h.svg",
+      "format": "svg"
+    },
+    {
+      "id": "t-o-cdfh",
+      "label": {
+        "en": "Larger Diagram, empty: x′ym′, x′y′m′, xy′m and x′y′m.",
+        "es-MX": "Diagrama mayor, vacías: x′ym′, x′y′m′, xy′m y x′y′m."
+      },
+      "params": {
+        "board": "t-o-cdfh"
+      },
+      "file": "plates/t-o-cdfh.svg",
+      "format": "svg"
+    },
+    {
+      "id": "t-o-cdfh-i-b",
+      "label": {
+        "en": "Larger Diagram, empty: x′ym′, x′y′m′, xy′m and x′y′m; occupied: xy′m′.",
+        "es-MX": "Diagrama mayor, vacías: x′ym′, x′y′m′, xy′m y x′y′m; ocupadas: xy′m′."
+      },
+      "params": {
+        "board": "t-o-cdfh-i-b"
+      },
+      "file": "plates/t-o-cdfh-i-b.svg",
+      "format": "svg"
+    },
+    {
+      "id": "t-o-cdfh-i-eg",
+      "label": {
+        "en": "Larger Diagram, empty: x′ym′, x′y′m′, xy′m and x′y′m; occupied: xym or x′ym.",
+        "es-MX": "Diagrama mayor, vacías: x′ym′, x′y′m′, xy′m y x′y′m; ocupadas: xym o x′ym."
+      },
+      "params": {
+        "board": "t-o-cdfh-i-eg"
+      },
+      "file": "plates/t-o-cdfh-i-eg.svg",
+      "format": "svg"
+    },
+    {
+      "id": "t-o-cdfh-i-g",
+      "label": {
+        "en": "Larger Diagram, empty: x′ym′, x′y′m′, xy′m and x′y′m; occupied: x′ym.",
+        "es-MX": "Diagrama mayor, vacías: x′ym′, x′y′m′, xy′m y x′y′m; ocupadas: x′ym."
+      },
+      "params": {
+        "board": "t-o-cdfh-i-g"
+      },
+      "file": "plates/t-o-cdfh-i-g.svg",
+      "format": "svg"
+    },
+    {
+      "id": "t-o-cdg-i-a",
+      "label": {
+        "en": "Larger Diagram, empty: x′ym′, x′y′m′ and x′ym; occupied: xym′.",
+        "es-MX": "Diagrama mayor, vacías: x′ym′, x′y′m′ y x′ym; ocupadas: xym′."
+      },
+      "params": {
+        "board": "t-o-cdg-i-a"
+      },
+      "file": "plates/t-o-cdg-i-a.svg",
+      "format": "svg"
+    },
+    {
+      "id": "t-o-ceg-i-a-h",
+      "label": {
+        "en": "Larger Diagram, empty: x′ym′, xym and x′ym; occupied: xym′ and x′y′m.",
+        "es-MX": "Diagrama mayor, vacías: x′ym′, xym y x′ym; ocupadas: xym′ y x′y′m."
+      },
+      "params": {
+        "board": "t-o-ceg-i-a-h"
+      },
+      "file": "plates/t-o-ceg-i-a-h.svg",
+      "format": "svg"
+    },
+    {
+      "id": "t-o-ef-i-ab-ac",
+      "label": {
+        "en": "Larger Diagram, empty: xym and xy′m; occupied: xym′ or xy′m′ and xym′ or x′ym′.",
+        "es-MX": "Diagrama mayor, vacías: xym y xy′m; ocupadas: xym′ o xy′m′ y xym′ o x′ym′."
+      },
+      "params": {
+        "board": "t-o-ef-i-ab-ac"
+      },
+      "file": "plates/t-o-ef-i-ab-ac.svg",
+      "format": "svg"
+    },
+    {
+      "id": "t-o-ef-i-ab-bd",
+      "label": {
+        "en": "Larger Diagram, empty: xym and xy′m; occupied: xym′ or xy′m′ and xy′m′ or x′y′m′.",
+        "es-MX": "Diagrama mayor, vacías: xym y xy′m; ocupadas: xym′ o xy′m′ y xy′m′ o x′y′m′."
+      },
+      "params": {
+        "board": "t-o-ef-i-ab-bd"
+      },
+      "file": "plates/t-o-ef-i-ab-bd.svg",
+      "format": "svg"
+    },
+    {
+      "id": "t-o-ef-i-ac",
+      "label": {
+        "en": "Larger Diagram, empty: xym and xy′m; occupied: xym′ or x′ym′.",
+        "es-MX": "Diagrama mayor, vacías: xym y xy′m; ocupadas: xym′ o x′ym′."
+      },
+      "params": {
+        "board": "t-o-ef-i-ac"
+      },
+      "file": "plates/t-o-ef-i-ac.svg",
+      "format": "svg"
+    },
+    {
+      "id": "t-o-ef-i-ac-gh",
+      "label": {
+        "en": "Larger Diagram, empty: xym and xy′m; occupied: xym′ or x′ym′ and x′ym or x′y′m.",
+        "es-MX": "Diagrama mayor, vacías: xym y xy′m; ocupadas: xym′ o x′ym′ y x′ym o x′y′m."
+      },
+      "params": {
+        "board": "t-o-ef-i-ac-gh"
+      },
+      "file": "plates/t-o-ef-i-ac-gh.svg",
+      "format": "svg"
+    },
+    {
+      "id": "t-o-ef-i-bd",
+      "label": {
+        "en": "Larger Diagram, empty: xym and xy′m; occupied: xy′m′ or x′y′m′.",
+        "es-MX": "Diagrama mayor, vacías: xym y xy′m; ocupadas: xy′m′ o x′y′m′."
+      },
+      "params": {
+        "board": "t-o-ef-i-bd"
+      },
+      "file": "plates/t-o-ef-i-bd.svg",
+      "format": "svg"
+    },
+    {
+      "id": "t-o-ef-i-g",
+      "label": {
+        "en": "Larger Diagram, empty: xym and xy′m; occupied: x′ym.",
+        "es-MX": "Diagrama mayor, vacías: xym y xy′m; ocupadas: x′ym."
+      },
+      "params": {
+        "board": "t-o-ef-i-g"
+      },
+      "file": "plates/t-o-ef-i-g.svg",
+      "format": "svg"
+    },
+    {
+      "id": "t-o-ef-i-h",
+      "label": {
+        "en": "Larger Diagram, empty: xym and xy′m; occupied: x′y′m.",
+        "es-MX": "Diagrama mayor, vacías: xym y xy′m; ocupadas: x′y′m."
+      },
+      "params": {
+        "board": "t-o-ef-i-h"
+      },
+      "file": "plates/t-o-ef-i-h.svg",
+      "format": "svg"
+    },
+    {
+      "id": "t-o-efg",
+      "label": {
+        "en": "Larger Diagram, empty: xym, xy′m and x′ym.",
+        "es-MX": "Diagrama mayor, vacías: xym, xy′m y x′ym."
+      },
+      "params": {
+        "board": "t-o-efg"
+      },
+      "file": "plates/t-o-efg.svg",
+      "format": "svg"
+    },
+    {
+      "id": "t-o-efg-i-ab",
+      "label": {
+        "en": "Larger Diagram, empty: xym, xy′m and x′ym; occupied: xym′ or xy′m′.",
+        "es-MX": "Diagrama mayor, vacías: xym, xy′m y x′ym; ocupadas: xym′ o xy′m′."
+      },
+      "params": {
+        "board": "t-o-efg-i-ab"
+      },
+      "file": "plates/t-o-efg-i-ab.svg",
+      "format": "svg"
+    },
+    {
+      "id": "t-o-efg-i-ab-ac",
+      "label": {
+        "en": "Larger Diagram, empty: xym, xy′m and x′ym; occupied: xym′ or xy′m′ and xym′ or x′ym′.",
+        "es-MX": "Diagrama mayor, vacías: xym, xy′m y x′ym; ocupadas: xym′ o xy′m′ y xym′ o x′ym′."
+      },
+      "params": {
+        "board": "t-o-efg-i-ab-ac"
+      },
+      "file": "plates/t-o-efg-i-ab-ac.svg",
+      "format": "svg"
+    },
+    {
+      "id": "t-o-efg-i-ac",
+      "label": {
+        "en": "Larger Diagram, empty: xym, xy′m and x′ym; occupied: xym′ or x′ym′.",
+        "es-MX": "Diagrama mayor, vacías: xym, xy′m y x′ym; ocupadas: xym′ o x′ym′."
+      },
+      "params": {
+        "board": "t-o-efg-i-ac"
+      },
+      "file": "plates/t-o-efg-i-ac.svg",
+      "format": "svg"
+    },
+    {
+      "id": "t-o-efg-i-h",
+      "label": {
+        "en": "Larger Diagram, empty: xym, xy′m and x′ym; occupied: x′y′m.",
+        "es-MX": "Diagrama mayor, vacías: xym, xy′m y x′ym; ocupadas: x′y′m."
+      },
+      "params": {
+        "board": "t-o-efg-i-h"
+      },
+      "file": "plates/t-o-efg-i-h.svg",
+      "format": "svg"
+    },
+    {
+      "id": "t-o-efh-i-bd",
+      "label": {
+        "en": "Larger Diagram, empty: xym, xy′m and x′y′m; occupied: xy′m′ or x′y′m′.",
+        "es-MX": "Diagrama mayor, vacías: xym, xy′m y x′y′m; ocupadas: xy′m′ o x′y′m′."
+      },
+      "params": {
+        "board": "t-o-efh-i-bd"
+      },
+      "file": "plates/t-o-efh-i-bd.svg",
+      "format": "svg"
+    },
+    {
+      "id": "t-o-eg",
+      "label": {
+        "en": "Larger Diagram, empty: xym and x′ym.",
+        "es-MX": "Diagrama mayor, vacías: xym y x′ym."
+      },
+      "params": {
+        "board": "t-o-eg"
+      },
+      "file": "plates/t-o-eg.svg",
+      "format": "svg"
+    },
+    {
+      "id": "t-o-eg-i-ac-f",
+      "label": {
+        "en": "Larger Diagram, empty: xym and x′ym; occupied: xym′ or x′ym′ and xy′m.",
+        "es-MX": "Diagrama mayor, vacías: xym y x′ym; ocupadas: xym′ o x′ym′ y xy′m."
+      },
+      "params": {
+        "board": "t-o-eg-i-ac-f"
+      },
+      "file": "plates/t-o-eg-i-ac-f.svg",
+      "format": "svg"
+    },
+    {
+      "id": "t-o-eg-i-cd",
+      "label": {
+        "en": "Larger Diagram, empty: xym and x′ym; occupied: x′ym′ or x′y′m′.",
+        "es-MX": "Diagrama mayor, vacías: xym y x′ym; ocupadas: x′ym′ o x′y′m′."
+      },
+      "params": {
+        "board": "t-o-eg-i-cd"
+      },
+      "file": "plates/t-o-eg-i-cd.svg",
+      "format": "svg"
+    },
+    {
+      "id": "t-o-eg-i-f",
+      "label": {
+        "en": "Larger Diagram, empty: xym and x′ym; occupied: xy′m.",
+        "es-MX": "Diagrama mayor, vacías: xym y x′ym; ocupadas: xy′m."
+      },
+      "params": {
+        "board": "t-o-eg-i-f"
+      },
+      "file": "plates/t-o-eg-i-f.svg",
+      "format": "svg"
+    },
+    {
+      "id": "t-o-eg-i-h",
+      "label": {
+        "en": "Larger Diagram, empty: xym and x′ym; occupied: x′y′m.",
+        "es-MX": "Diagrama mayor, vacías: xym y x′ym; ocupadas: x′y′m."
+      },
+      "params": {
+        "board": "t-o-eg-i-h"
+      },
+      "file": "plates/t-o-eg-i-h.svg",
+      "format": "svg"
+    },
+    {
+      "id": "t-o-egh",
+      "label": {
+        "en": "Larger Diagram, empty: xym, x′ym and x′y′m.",
+        "es-MX": "Diagrama mayor, vacías: xym, x′ym y x′y′m."
+      },
+      "params": {
+        "board": "t-o-egh"
+      },
+      "file": "plates/t-o-egh.svg",
+      "format": "svg"
+    },
+    {
+      "id": "t-o-egh-i-ac",
+      "label": {
+        "en": "Larger Diagram, empty: xym, x′ym and x′y′m; occupied: xym′ or x′ym′.",
+        "es-MX": "Diagrama mayor, vacías: xym, x′ym y x′y′m; ocupadas: xym′ o x′ym′."
+      },
+      "params": {
+        "board": "t-o-egh-i-ac"
+      },
+      "file": "plates/t-o-egh-i-ac.svg",
+      "format": "svg"
+    },
+    {
+      "id": "t-o-fgh",
+      "label": {
+        "en": "Larger Diagram, empty: xy′m, x′ym and x′y′m.",
+        "es-MX": "Diagrama mayor, vacías: xy′m, x′ym y x′y′m."
+      },
+      "params": {
+        "board": "t-o-fgh"
+      },
+      "file": "plates/t-o-fgh.svg",
+      "format": "svg"
+    },
+    {
+      "id": "t-o-fgh-i-cd",
+      "label": {
+        "en": "Larger Diagram, empty: xy′m, x′ym and x′y′m; occupied: x′ym′ or x′y′m′.",
+        "es-MX": "Diagrama mayor, vacías: xy′m, x′ym y x′y′m; ocupadas: x′ym′ o x′y′m′."
+      },
+      "params": {
+        "board": "t-o-fgh-i-cd"
+      },
+      "file": "plates/t-o-fgh-i-cd.svg",
+      "format": "svg"
+    },
+    {
+      "id": "t-o-fgh-i-e",
+      "label": {
+        "en": "Larger Diagram, empty: xy′m, x′ym and x′y′m; occupied: xym.",
+        "es-MX": "Diagrama mayor, vacías: xy′m, x′ym y x′y′m; ocupadas: xym."
+      },
+      "params": {
+        "board": "t-o-fgh-i-e"
+      },
+      "file": "plates/t-o-fgh-i-e.svg",
+      "format": "svg"
+    },
+    {
+      "id": "t-o-fh-i-ab-eg",
+      "label": {
+        "en": "Larger Diagram, empty: xy′m and x′y′m; occupied: xym′ or xy′m′ and xym or x′ym.",
+        "es-MX": "Diagrama mayor, vacías: xy′m y x′y′m; ocupadas: xym′ o xy′m′ y xym o x′ym."
+      },
+      "params": {
+        "board": "t-o-fh-i-ab-eg"
+      },
+      "file": "plates/t-o-fh-i-ab-eg.svg",
+      "format": "svg"
+    },
+    {
+      "id": "t-o-fh-i-bd-cd",
+      "label": {
+        "en": "Larger Diagram, empty: xy′m and x′y′m; occupied: xy′m′ or x′y′m′ and x′ym′ or x′y′m′.",
+        "es-MX": "Diagrama mayor, vacías: xy′m y x′y′m; ocupadas: xy′m′ o x′y′m′ y x′ym′ o x′y′m′."
+      },
+      "params": {
+        "board": "t-o-fh-i-bd-cd"
+      },
+      "file": "plates/t-o-fh-i-bd-cd.svg",
+      "format": "svg"
+    },
+    {
+      "id": "t-o-fh-i-cd",
+      "label": {
+        "en": "Larger Diagram, empty: xy′m and x′y′m; occupied: x′ym′ or x′y′m′.",
+        "es-MX": "Diagrama mayor, vacías: xy′m y x′y′m; ocupadas: x′ym′ o x′y′m′."
+      },
+      "params": {
+        "board": "t-o-fh-i-cd"
+      },
+      "file": "plates/t-o-fh-i-cd.svg",
+      "format": "svg"
+    },
+    {
+      "id": "t-o-fh-i-e",
+      "label": {
+        "en": "Larger Diagram, empty: xy′m and x′y′m; occupied: xym.",
+        "es-MX": "Diagrama mayor, vacías: xy′m y x′y′m; ocupadas: xym."
+      },
+      "params": {
+        "board": "t-o-fh-i-e"
+      },
+      "file": "plates/t-o-fh-i-e.svg",
+      "format": "svg"
+    },
+    {
+      "id": "t-o-gh",
+      "label": {
+        "en": "Larger Diagram, empty: x′ym and x′y′m.",
+        "es-MX": "Diagrama mayor, vacías: x′ym y x′y′m."
+      },
+      "params": {
+        "board": "t-o-gh"
+      },
+      "file": "plates/t-o-gh.svg",
+      "format": "svg"
+    },
+    {
+      "id": "t-o-gh-i-ac-ef",
+      "label": {
+        "en": "Larger Diagram, empty: x′ym and x′y′m; occupied: xym′ or x′ym′ and xym or xy′m.",
+        "es-MX": "Diagrama mayor, vacías: x′ym y x′y′m; ocupadas: xym′ o x′ym′ y xym o xy′m."
+      },
+      "params": {
+        "board": "t-o-gh-i-ac-ef"
+      },
+      "file": "plates/t-o-gh-i-ac-ef.svg",
+      "format": "svg"
+    },
+    {
+      "id": "t-o-gh-i-e",
+      "label": {
+        "en": "Larger Diagram, empty: x′ym and x′y′m; occupied: xym.",
+        "es-MX": "Diagrama mayor, vacías: x′ym y x′y′m; ocupadas: xym."
+      },
+      "params": {
+        "board": "t-o-gh-i-e"
+      },
+      "file": "plates/t-o-gh-i-e.svg",
+      "format": "svg"
+    },
+    {
+      "id": "t-o-gh-i-e-ef",
+      "label": {
+        "en": "Larger Diagram, empty: x′ym and x′y′m; occupied: xym and xym or xy′m.",
+        "es-MX": "Diagrama mayor, vacías: x′ym y x′y′m; ocupadas: xym y xym o xy′m."
+      },
+      "params": {
+        "board": "t-o-gh-i-e-ef"
+      },
+      "file": "plates/t-o-gh-i-e-ef.svg",
+      "format": "svg"
+    },
+    {
+      "id": "t-o-gh-i-f",
+      "label": {
+        "en": "Larger Diagram, empty: x′ym and x′y′m; occupied: xy′m.",
+        "es-MX": "Diagrama mayor, vacías: x′ym y x′y′m; ocupadas: xy′m."
+      },
+      "params": {
+        "board": "t-o-gh-i-f"
+      },
+      "file": "plates/t-o-gh-i-f.svg",
+      "format": "svg"
+    },
+    {
+      "id": "tc-i-ab",
+      "label": {
+        "en": "Larger Diagram, occupied: xym′ or xy′m′.",
+        "es-MX": "Diagrama mayor, ocupadas: xym′ o xy′m′."
+      },
+      "params": {
+        "board": "tc-i-ab"
+      },
+      "file": "plates/tc-i-ab.svg",
+      "format": "svg"
+    },
+    {
+      "id": "tc-i-ac",
+      "label": {
+        "en": "Larger Diagram, occupied: xym′ or x′ym′.",
+        "es-MX": "Diagrama mayor, ocupadas: xym′ o x′ym′."
+      },
+      "params": {
+        "board": "tc-i-ac"
+      },
+      "file": "plates/tc-i-ac.svg",
+      "format": "svg"
+    },
+    {
+      "id": "tc-i-bd",
+      "label": {
+        "en": "Larger Diagram, occupied: xy′m′ or x′y′m′.",
+        "es-MX": "Diagrama mayor, ocupadas: xy′m′ o x′y′m′."
+      },
+      "params": {
+        "board": "tc-i-bd"
+      },
+      "file": "plates/tc-i-bd.svg",
+      "format": "svg"
+    },
+    {
+      "id": "tc-i-cd",
+      "label": {
+        "en": "Larger Diagram, occupied: x′ym′ or x′y′m′.",
+        "es-MX": "Diagrama mayor, ocupadas: x′ym′ o x′y′m′."
+      },
+      "params": {
+        "board": "tc-i-cd"
+      },
+      "file": "plates/tc-i-cd.svg",
+      "format": "svg"
+    },
+    {
+      "id": "tc-i-ef",
+      "label": {
+        "en": "Larger Diagram, occupied: xym or xy′m.",
+        "es-MX": "Diagrama mayor, ocupadas: xym o xy′m."
+      },
+      "params": {
+        "board": "tc-i-ef"
+      },
+      "file": "plates/tc-i-ef.svg",
+      "format": "svg"
+    },
+    {
+      "id": "tc-i-eg",
+      "label": {
+        "en": "Larger Diagram, occupied: xym or x′ym.",
+        "es-MX": "Diagrama mayor, ocupadas: xym o x′ym."
+      },
+      "params": {
+        "board": "tc-i-eg"
+      },
+      "file": "plates/tc-i-eg.svg",
+      "format": "svg"
+    },
+    {
+      "id": "tc-i-fh",
+      "label": {
+        "en": "Larger Diagram, occupied: xy′m or x′y′m.",
+        "es-MX": "Diagrama mayor, ocupadas: xy′m o x′y′m."
+      },
+      "params": {
+        "board": "tc-i-fh"
+      },
+      "file": "plates/tc-i-fh.svg",
+      "format": "svg"
+    },
+    {
+      "id": "tc-i-gh",
+      "label": {
+        "en": "Larger Diagram, occupied: x′ym or x′y′m.",
+        "es-MX": "Diagrama mayor, ocupadas: x′ym o x′y′m."
+      },
+      "params": {
+        "board": "tc-i-gh"
+      },
+      "file": "plates/tc-i-gh.svg",
+      "format": "svg"
+    },
+    {
+      "id": "tc-o-ab",
+      "label": {
+        "en": "Larger Diagram, empty: xym′ and xy′m′.",
+        "es-MX": "Diagrama mayor, vacías: xym′ y xy′m′."
+      },
+      "params": {
+        "board": "tc-o-ab"
+      },
+      "file": "plates/tc-o-ab.svg",
+      "format": "svg"
+    },
+    {
+      "id": "tc-o-ab-i-cd",
+      "label": {
+        "en": "Larger Diagram, empty: xym′ and xy′m′; occupied: x′ym′ or x′y′m′.",
+        "es-MX": "Diagrama mayor, vacías: xym′ y xy′m′; ocupadas: x′ym′ o x′y′m′."
+      },
+      "params": {
+        "board": "tc-o-ab-i-cd"
+      },
+      "file": "plates/tc-o-ab-i-cd.svg",
+      "format": "svg"
+    },
+    {
+      "id": "tc-o-ab-i-ef",
+      "label": {
+        "en": "Larger Diagram, empty: xym′ and xy′m′; occupied: xym or xy′m.",
+        "es-MX": "Diagrama mayor, vacías: xym′ y xy′m′; ocupadas: xym o xy′m."
+      },
+      "params": {
+        "board": "tc-o-ab-i-ef"
+      },
+      "file": "plates/tc-o-ab-i-ef.svg",
+      "format": "svg"
+    },
+    {
+      "id": "tc-o-ac",
+      "label": {
+        "en": "Larger Diagram, empty: xym′ and x′ym′.",
+        "es-MX": "Diagrama mayor, vacías: xym′ y x′ym′."
+      },
+      "params": {
+        "board": "tc-o-ac"
+      },
+      "file": "plates/tc-o-ac.svg",
+      "format": "svg"
+    },
+    {
+      "id": "tc-o-ac-i-bd",
+      "label": {
+        "en": "Larger Diagram, empty: xym′ and x′ym′; occupied: xy′m′ or x′y′m′.",
+        "es-MX": "Diagrama mayor, vacías: xym′ y x′ym′; ocupadas: xy′m′ o x′y′m′."
+      },
+      "params": {
+        "board": "tc-o-ac-i-bd"
+      },
+      "file": "plates/tc-o-ac-i-bd.svg",
+      "format": "svg"
+    },
+    {
+      "id": "tc-o-ac-i-eg",
+      "label": {
+        "en": "Larger Diagram, empty: xym′ and x′ym′; occupied: xym or x′ym.",
+        "es-MX": "Diagrama mayor, vacías: xym′ y x′ym′; ocupadas: xym o x′ym."
+      },
+      "params": {
+        "board": "tc-o-ac-i-eg"
+      },
+      "file": "plates/tc-o-ac-i-eg.svg",
+      "format": "svg"
+    },
+    {
+      "id": "tc-o-bd",
+      "label": {
+        "en": "Larger Diagram, empty: xy′m′ and x′y′m′.",
+        "es-MX": "Diagrama mayor, vacías: xy′m′ y x′y′m′."
+      },
+      "params": {
+        "board": "tc-o-bd"
+      },
+      "file": "plates/tc-o-bd.svg",
+      "format": "svg"
+    },
+    {
+      "id": "tc-o-bd-i-ac",
+      "label": {
+        "en": "Larger Diagram, empty: xy′m′ and x′y′m′; occupied: xym′ or x′ym′.",
+        "es-MX": "Diagrama mayor, vacías: xy′m′ y x′y′m′; ocupadas: xym′ o x′ym′."
+      },
+      "params": {
+        "board": "tc-o-bd-i-ac"
+      },
+      "file": "plates/tc-o-bd-i-ac.svg",
+      "format": "svg"
+    },
+    {
+      "id": "tc-o-bd-i-fh",
+      "label": {
+        "en": "Larger Diagram, empty: xy′m′ and x′y′m′; occupied: xy′m or x′y′m.",
+        "es-MX": "Diagrama mayor, vacías: xy′m′ y x′y′m′; ocupadas: xy′m o x′y′m."
+      },
+      "params": {
+        "board": "tc-o-bd-i-fh"
+      },
+      "file": "plates/tc-o-bd-i-fh.svg",
+      "format": "svg"
+    },
+    {
+      "id": "tc-o-cd",
+      "label": {
+        "en": "Larger Diagram, empty: x′ym′ and x′y′m′.",
+        "es-MX": "Diagrama mayor, vacías: x′ym′ y x′y′m′."
+      },
+      "params": {
+        "board": "tc-o-cd"
+      },
+      "file": "plates/tc-o-cd.svg",
+      "format": "svg"
+    },
+    {
+      "id": "tc-o-cd-i-ab",
+      "label": {
+        "en": "Larger Diagram, empty: x′ym′ and x′y′m′; occupied: xym′ or xy′m′.",
+        "es-MX": "Diagrama mayor, vacías: x′ym′ y x′y′m′; ocupadas: xym′ o xy′m′."
+      },
+      "params": {
+        "board": "tc-o-cd-i-ab"
+      },
+      "file": "plates/tc-o-cd-i-ab.svg",
+      "format": "svg"
+    },
+    {
+      "id": "tc-o-cd-i-gh",
+      "label": {
+        "en": "Larger Diagram, empty: x′ym′ and x′y′m′; occupied: x′ym or x′y′m.",
+        "es-MX": "Diagrama mayor, vacías: x′ym′ y x′y′m′; ocupadas: x′ym o x′y′m."
+      },
+      "params": {
+        "board": "tc-o-cd-i-gh"
+      },
+      "file": "plates/tc-o-cd-i-gh.svg",
+      "format": "svg"
+    },
+    {
+      "id": "tc-o-ef",
+      "label": {
+        "en": "Larger Diagram, empty: xym and xy′m.",
+        "es-MX": "Diagrama mayor, vacías: xym y xy′m."
+      },
+      "params": {
+        "board": "tc-o-ef"
+      },
+      "file": "plates/tc-o-ef.svg",
+      "format": "svg"
+    },
+    {
+      "id": "tc-o-ef-i-ab",
+      "label": {
+        "en": "Larger Diagram, empty: xym and xy′m; occupied: xym′ or xy′m′.",
+        "es-MX": "Diagrama mayor, vacías: xym y xy′m; ocupadas: xym′ o xy′m′."
+      },
+      "params": {
+        "board": "tc-o-ef-i-ab"
+      },
+      "file": "plates/tc-o-ef-i-ab.svg",
+      "format": "svg"
+    },
+    {
+      "id": "tc-o-ef-i-gh",
+      "label": {
+        "en": "Larger Diagram, empty: xym and xy′m; occupied: x′ym or x′y′m.",
+        "es-MX": "Diagrama mayor, vacías: xym y xy′m; ocupadas: x′ym o x′y′m."
+      },
+      "params": {
+        "board": "tc-o-ef-i-gh"
+      },
+      "file": "plates/tc-o-ef-i-gh.svg",
+      "format": "svg"
+    },
+    {
+      "id": "tc-o-eg",
+      "label": {
+        "en": "Larger Diagram, empty: xym and x′ym.",
+        "es-MX": "Diagrama mayor, vacías: xym y x′ym."
+      },
+      "params": {
+        "board": "tc-o-eg"
+      },
+      "file": "plates/tc-o-eg.svg",
+      "format": "svg"
+    },
+    {
+      "id": "tc-o-eg-i-ac",
+      "label": {
+        "en": "Larger Diagram, empty: xym and x′ym; occupied: xym′ or x′ym′.",
+        "es-MX": "Diagrama mayor, vacías: xym y x′ym; ocupadas: xym′ o x′ym′."
+      },
+      "params": {
+        "board": "tc-o-eg-i-ac"
+      },
+      "file": "plates/tc-o-eg-i-ac.svg",
+      "format": "svg"
+    },
+    {
+      "id": "tc-o-eg-i-fh",
+      "label": {
+        "en": "Larger Diagram, empty: xym and x′ym; occupied: xy′m or x′y′m.",
+        "es-MX": "Diagrama mayor, vacías: xym y x′ym; ocupadas: xy′m o x′y′m."
+      },
+      "params": {
+        "board": "tc-o-eg-i-fh"
+      },
+      "file": "plates/tc-o-eg-i-fh.svg",
+      "format": "svg"
+    },
+    {
+      "id": "tc-o-fh",
+      "label": {
+        "en": "Larger Diagram, empty: xy′m and x′y′m.",
+        "es-MX": "Diagrama mayor, vacías: xy′m y x′y′m."
+      },
+      "params": {
+        "board": "tc-o-fh"
+      },
+      "file": "plates/tc-o-fh.svg",
+      "format": "svg"
+    },
+    {
+      "id": "tc-o-fh-i-bd",
+      "label": {
+        "en": "Larger Diagram, empty: xy′m and x′y′m; occupied: xy′m′ or x′y′m′.",
+        "es-MX": "Diagrama mayor, vacías: xy′m y x′y′m; ocupadas: xy′m′ o x′y′m′."
+      },
+      "params": {
+        "board": "tc-o-fh-i-bd"
+      },
+      "file": "plates/tc-o-fh-i-bd.svg",
+      "format": "svg"
+    },
+    {
+      "id": "tc-o-fh-i-eg",
+      "label": {
+        "en": "Larger Diagram, empty: xy′m and x′y′m; occupied: xym or x′ym.",
+        "es-MX": "Diagrama mayor, vacías: xy′m y x′y′m; ocupadas: xym o x′ym."
+      },
+      "params": {
+        "board": "tc-o-fh-i-eg"
+      },
+      "file": "plates/tc-o-fh-i-eg.svg",
+      "format": "svg"
+    },
+    {
+      "id": "tc-o-gh",
+      "label": {
+        "en": "Larger Diagram, empty: x′ym and x′y′m.",
+        "es-MX": "Diagrama mayor, vacías: x′ym y x′y′m."
+      },
+      "params": {
+        "board": "tc-o-gh"
+      },
+      "file": "plates/tc-o-gh.svg",
+      "format": "svg"
+    },
+    {
+      "id": "tc-o-gh-i-cd",
+      "label": {
+        "en": "Larger Diagram, empty: x′ym and x′y′m; occupied: x′ym′ or x′y′m′.",
+        "es-MX": "Diagrama mayor, vacías: x′ym y x′y′m; ocupadas: x′ym′ o x′y′m′."
+      },
+      "params": {
+        "board": "tc-o-gh-i-cd"
+      },
+      "file": "plates/tc-o-gh-i-cd.svg",
+      "format": "svg"
+    },
+    {
+      "id": "tc-o-gh-i-ef",
+      "label": {
+        "en": "Larger Diagram, empty: x′ym and x′y′m; occupied: xym or xy′m.",
+        "es-MX": "Diagrama mayor, vacías: x′ym y x′y′m; ocupadas: xym o xy′m."
+      },
+      "params": {
+        "board": "tc-o-gh-i-ef"
+      },
+      "file": "plates/tc-o-gh-i-ef.svg",
+      "format": "svg"
+    },
+    {
+      "id": "tr-o-ab-i-ef",
+      "label": {
+        "en": "Larger Diagram, empty: xym′ and xy′m′; occupied: xym or xy′m.",
+        "es-MX": "Diagrama mayor, vacías: xym′ y xy′m′; ocupadas: xym o xy′m."
+      },
+      "params": {
+        "board": "tr-o-ab-i-ef"
+      },
+      "file": "plates/tr-o-ab-i-ef.svg",
+      "format": "svg"
+    },
+    {
+      "id": "tr-o-abfh-i-e",
+      "label": {
+        "en": "Larger Diagram, empty: xym′, xy′m′, xy′m and x′y′m; occupied: xym.",
+        "es-MX": "Diagrama mayor, vacías: xym′, xy′m′, xy′m y x′y′m; ocupadas: xym."
+      },
+      "params": {
+        "board": "tr-o-abfh-i-e"
+      },
+      "file": "plates/tr-o-abfh-i-e.svg",
+      "format": "svg"
+    },
+    {
+      "id": "tr-o-fh",
+      "label": {
+        "en": "Larger Diagram, empty: xy′m and x′y′m.",
+        "es-MX": "Diagrama mayor, vacías: xy′m y x′y′m."
+      },
+      "params": {
+        "board": "tr-o-fh"
+      },
+      "file": "plates/tr-o-fh.svg",
+      "format": "svg"
+    }
+  ],
+  "accessibility": {
+    "summary": {
+      "en": "Two square boards, one with four cells and one with eight. A cell that is empty carries an O and one that is occupied an I, or a grey and a red counter.",
+      "es-MX": "Dos tableros cuadrados, uno de cuatro celdas y otro de ocho. La celda vacía lleva una O y la ocupada una I, o bien una ficha gris y una roja."
+    },
+    "dataTable": true,
+    "reducedMotion": "instant"
+  }
+}

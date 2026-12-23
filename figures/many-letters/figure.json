@@ -1,0 +1,131 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "many-letters",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "renderTier": "svg",
+  "usesWasm": false,
+  "aspectRatio": "360/360",
+  "minHeightPx": 560,
+  "maxPayloadKb": 48,
+  "parameters": {
+    "letters": {
+      "type": "number",
+      "min": 4,
+      "max": 8,
+      "default": 4,
+      "step": 1
+    },
+    "lit": {
+      "type": "boolean",
+      "default": true
+    },
+    "a": {
+      "type": "boolean",
+      "default": true
+    },
+    "b": {
+      "type": "boolean",
+      "default": true
+    },
+    "c": {
+      "type": "boolean",
+      "default": false
+    },
+    "d": {
+      "type": "boolean",
+      "default": false
+    },
+    "e": {
+      "type": "boolean",
+      "default": true
+    },
+    "h": {
+      "type": "boolean",
+      "default": true
+    },
+    "k": {
+      "type": "boolean",
+      "default": true
+    },
+    "l": {
+      "type": "boolean",
+      "default": true
+    }
+  },
+  "plates": [
+    {
+      "id": "f13",
+      "label": {
+        "en": "The Diagram for four letters, with 16 Cells.",
+        "es-MX": "El diagrama para cuatro letras, con 16 celdas."
+      },
+      "params": {
+        "letters": 4,
+        "lit": false
+      },
+      "file": "plates/f13.svg",
+      "format": "svg"
+    },
+    {
+      "id": "f14",
+      "label": {
+        "en": "The Diagram for five letters, with 32 Cells.",
+        "es-MX": "El diagrama para cinco letras, con 32 celdas."
+      },
+      "params": {
+        "letters": 5,
+        "lit": false
+      },
+      "file": "plates/f14.svg",
+      "format": "svg"
+    },
+    {
+      "id": "f15",
+      "label": {
+        "en": "The Diagram for six letters, with 64 Cells.",
+        "es-MX": "El diagrama para seis letras, con 64 celdas."
+      },
+      "params": {
+        "letters": 6,
+        "lit": false
+      },
+      "file": "plates/f15.svg",
+      "format": "svg"
+    },
+    {
+      "id": "f16",
+      "label": {
+        "en": "The Diagram for seven letters, with 128 Cells.",
+        "es-MX": "El diagrama para siete letras, con 128 celdas."
+      },
+      "params": {
+        "letters": 7,
+        "lit": false
+      },
+      "file": "plates/f16.svg",
+      "format": "svg"
+    },
+    {
+      "id": "f17",
+      "label": {
+        "en": "The Diagram for eight letters, with 256 Cells.",
+        "es-MX": "El diagrama para ocho letras, con 256 celdas."
+      },
+      "params": {
+        "letters": 8,
+        "lit": false
+      },
+      "file": "plates/f17.svg",
+      "format": "svg"
+    }
+  ],
+  "accessibility": {
+    "summary": {
+      "en": "A square cut into halves for a and b and by two oblongs for c and d: sixteen cells. For more letters each cell is cut again, by a slanting line, by a cross, by a cross with a small square, and by a copy of the whole.",
+      "es-MX": "Un cuadrado partido en mitades para a y b y por dos rectángulos para c y d: dieciséis celdas. Con más letras cada celda se parte de nuevo: con una línea inclinada, con una cruz, con una cruz y un cuadrado pequeño, y con una copia del todo."
+    },
+    "dataTable": true,
+    "reducedMotion": "instant"
+  }
+}

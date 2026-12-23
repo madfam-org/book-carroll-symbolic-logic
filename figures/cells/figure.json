@@ -1,0 +1,117 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "cells",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "renderTier": "svg",
+  "usesWasm": false,
+  "aspectRatio": "360/214",
+  "minHeightPx": 330,
+  "maxPayloadKb": 48,
+  "parameters": {
+    "shown": {
+      "type": "enum",
+      "values": [
+        "smaller",
+        "larger",
+        "both",
+        "books"
+      ],
+      "default": "smaller"
+    },
+    "small": {
+      "type": "enum",
+      "values": [
+        "none",
+        "x",
+        "x'",
+        "y",
+        "y'",
+        "xy",
+        "xy'",
+        "x'y",
+        "x'y'"
+      ],
+      "default": "none"
+    },
+    "large": {
+      "type": "enum",
+      "values": [
+        "none",
+        "x",
+        "x'",
+        "y",
+        "y'",
+        "m",
+        "m'",
+        "xy",
+        "xy'",
+        "xm",
+        "xm'",
+        "x'y",
+        "x'y'",
+        "x'm",
+        "x'm'",
+        "ym",
+        "ym'",
+        "y'm",
+        "y'm'",
+        "xym",
+        "xym'",
+        "xy'm",
+        "xy'm'",
+        "x'ym",
+        "x'ym'",
+        "x'y'm",
+        "x'y'm'"
+      ],
+      "default": "none"
+    }
+  },
+  "plates": [
+    {
+      "id": "smaller",
+      "label": {
+        "en": "The smaller Diagram. North-West Cell xy, North-East xy′, South-West x′y, South-East x′y′.",
+        "es-MX": "El diagrama menor. Celda noroeste xy, noreste xy′, suroeste x′y, sureste x′y′."
+      },
+      "params": {
+        "shown": "smaller"
+      },
+      "file": "plates/smaller.svg",
+      "format": "svg"
+    },
+    {
+      "id": "both",
+      "label": {
+        "en": "The smaller Diagram, and beside it the larger one. Each quarter of the larger has an outer Cell, for m′, and an inner one, for m.",
+        "es-MX": "El diagrama menor y, a su lado, el mayor. Cada cuarto del mayor tiene una celda exterior, para m′, y una interior, para m."
+      },
+      "params": {
+        "shown": "both"
+      },
+      "file": "plates/both.svg",
+      "format": "svg"
+    },
+    {
+      "id": "books",
+      "label": {
+        "en": "The smaller Diagram with books: old English ones North-West, old foreign ones North-East, new English ones South-West, new foreign ones South-East.",
+        "es-MX": "El diagrama menor con libros: los ingleses antiguos al noroeste, los extranjeros antiguos al noreste, los ingleses nuevos al suroeste y los extranjeros nuevos al sureste."
+      },
+      "params": {
+        "shown": "books"
+      },
+      "file": "plates/books.svg",
+      "format": "svg"
+    }
+  ],
+  "accessibility": {
+    "summary": {
+      "en": "Two square boards. On the smaller, x has the North Half and y the West Half, so that its four cells are xy, xy′, x′y and x′y′. The larger adds an inner square for m: eight cells.",
+      "es-MX": "Dos tableros cuadrados. En el menor, x tiene la mitad norte e y la mitad oeste, de modo que sus cuatro celdas son xy, xy′, x′y y x′y′. El mayor añade un cuadrado interior para m: ocho celdas."
+    },
+    "dataTable": true,
+    "reducedMotion": "instant"
+  }
+}

@@ -1,0 +1,133 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "smaller-board",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "renderTier": "svg",
+  "usesWasm": false,
+  "aspectRatio": "360/236",
+  "minHeightPx": 520,
+  "maxPayloadKb": 48,
+  "parameters": {
+    "ask": {
+      "type": "enum",
+      "values": [
+        "nothing",
+        "some-x",
+        "no-x",
+        "some-x'",
+        "no-x'",
+        "some-y",
+        "no-y",
+        "some-y'",
+        "no-y'",
+        "some-x-y",
+        "some-x-y'",
+        "some-x'-y",
+        "some-x'-y'",
+        "no-x-y",
+        "no-x-y'",
+        "no-x'-y",
+        "no-x'-y'",
+        "all-x-y",
+        "all-x-y'",
+        "all-x'-y",
+        "all-x'-y'",
+        "all-y-x",
+        "all-y-x'",
+        "all-y'-x",
+        "all-y'-x'"
+      ],
+      "default": "nothing"
+    },
+    "northWest": {
+      "type": "enum",
+      "values": [
+        "none",
+        "red",
+        "grey"
+      ],
+      "default": "none"
+    },
+    "northEast": {
+      "type": "enum",
+      "values": [
+        "none",
+        "red",
+        "grey"
+      ],
+      "default": "none"
+    },
+    "southWest": {
+      "type": "enum",
+      "values": [
+        "none",
+        "red",
+        "grey"
+      ],
+      "default": "none"
+    },
+    "southEast": {
+      "type": "enum",
+      "values": [
+        "none",
+        "red",
+        "grey"
+      ],
+      "default": "none"
+    },
+    "line": {
+      "type": "enum",
+      "values": [
+        "none",
+        "ab",
+        "cd",
+        "ac",
+        "bd"
+      ],
+      "default": "none"
+    }
+  },
+  "plates": [
+    {
+      "id": "all-x-are-y",
+      "label": {
+        "en": "All x are y: a red counter in the Cell xy and a grey one in xy′.",
+        "es-MX": "Todo x es y: una ficha roja en la celda xy y una gris en xy′."
+      },
+      "params": {
+        "northWest": "red",
+        "northEast": "grey",
+        "southWest": "none",
+        "southEast": "none",
+        "line": "none"
+      },
+      "file": "plates/all-x-are-y.svg",
+      "format": "svg"
+    },
+    {
+      "id": "some-x-exist",
+      "label": {
+        "en": "Some x exist: a red counter on the line between xy and xy′.",
+        "es-MX": "Hay algún x: una ficha roja en la línea entre xy y xy′."
+      },
+      "params": {
+        "northWest": "none",
+        "northEast": "none",
+        "southWest": "none",
+        "southEast": "none",
+        "line": "ab"
+      },
+      "file": "plates/some-x-exist.svg",
+      "format": "svg"
+    }
+  ],
+  "accessibility": {
+    "summary": {
+      "en": "A square board with four cells, for xy, xy′, x′y and x′y′. A red counter in a cell says that something is there; a grey one, that nothing is. A red counter on a line says that something is on one side or the other.",
+      "es-MX": "Un tablero cuadrado de cuatro celdas, para xy, xy′, x′y y x′y′. Una ficha roja en una celda dice que ahí hay algo; una gris, que no hay nada. Una ficha roja sobre una línea dice que hay algo a un lado o al otro."
+    },
+    "dataTable": true,
+    "reducedMotion": "instant"
+  }
+}
